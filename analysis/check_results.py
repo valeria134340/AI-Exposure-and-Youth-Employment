@@ -22,3 +22,14 @@ c=pd.read_csv(T/'countries.csv')
 np.testing.assert_allclose(c.High-c.Low,c.High_minus_Low_pp)
 assert set(c.loc[c.High<c.Low,'ref_area'])=={'GBR','AUS'}
 print(f'PASS: rho={rho:.3f}, p={p:.4f}, H={H:.3f}, group p={pk:.4f}, selected={keep.sum()}')
+
+examples=pd.read_csv(T/'us_examples.csv')
+assert len(examples)==7 and examples.in_sample.sum()==6
+np.testing.assert_allclose(examples.gap_pp,100*(examples.youth_2024/examples.youth_2022-examples.adult_2024/examples.adult_2022))
+uk=pd.read_csv(T/'uk_detail.csv')
+assert len(uk)==12
+np.testing.assert_allclose(uk.gap_pp,100*(uk.youth_2025/uk.youth_2022-uk.adult_2025/uk.adult_2022))
+assert round(100*(uk.youth_2025.sum()/uk.youth_2022.sum()-uk.adult_2025.sum()/uk.adult_2022.sum()),2)==-6.91
+assert pd.read_csv(T/'trajectories.csv').groupby('code').year.nunique().eq(14).sum()==5
+assert pd.read_csv(T/'shares.csv').groupby('ref_area').year.nunique().eq(6).sum()==6
+print('PASS: occupational examples, appendix and time series')

@@ -7,7 +7,21 @@
 @page{size:A4;margin:0}
 @media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{font:10.5pt/1.38 Arial;background:white}nav,.screen{display:none!important}.print{display:block}article,article:nth-of-type(even){position:relative;width:210mm;height:296.8mm;padding:16mm 17mm 18mm;break-after:page;background:white;border:0}article:last-of-type{break-after:auto}footer{display:flex;position:absolute;bottom:11mm;left:17mm;right:17mm;border-top:1px solid var(--line);padding-top:9px;font-size:9px}h1{font-size:49px}h2{font-size:36px;margin:16px 0}.lead{font-size:18px}h3{margin-top:17px}p{max-width:none;margin:5px 0 10px}.cols{gap:22px;margin:17px 0}.metrics{gap:9px;margin:18px 0}.metrics>div,aside{padding:14px;font-size:13.5px}.metric{font-size:34px}.kicker{font-size:10px}figure{margin:12px auto;max-width:625px}figure svg{border:1px solid var(--line);border-radius:10px}.scroll{overflow:visible}td,th{padding:6px}a{text-decoration:none}#sources{font-size:10.8pt;line-height:1.5}li{margin-bottom:5px}}
 </style>
-<nav><b>LABOUR / DATA</b><a href="#brief">Brief</a><a href="#global">Six countries</a><a href="#us">US evidence</a><a href="#careers">Careers</a><a href="#sources">Methods</a><a href="report.pdf">PDF ↓</a></nav>
+<style>
+figure svg{height:auto}figcaption b{color:var(--g)}.kicker span{color:#5e6887}
+#picker{background:#e1eef6;padding:18px 22px;border-radius:12px;margin:22px 0}
+#picker select{display:block;margin:10px 0;width:100%;text-overflow:ellipsis}
+#histout{font-variant-numeric:tabular-nums;font-weight:600}
+#fig-scatter svg .active{stroke:#122a3b;stroke-width:3;opacity:1}
+#fig-scatter svg [data-row]{cursor:pointer}
+#uk aside{background:#f8ece4;border-color:#b95d45}
+#examples aside{background:#e5eef8;border-color:#236cac}
+#robust aside{background:#f1edf9;border-color:#7562a5}
+@media screen and (min-width:741px){figure{max-width:900px}article>p,article>aside{max-width:90ch}#picker{max-width:900px;margin-inline:auto}}
+@media screen and (max-width:740px){#fig-shares .scroll svg{min-width:0}#fig-shares .scroll:after{display:none}#fig-shares svg{width:100%}.kicker{flex-wrap:wrap}#picker{padding:14px}.scroll{scrollbar-width:thin}}
+@media print{#global figure{max-width:579px;margin:9px auto}#global h3,#robust h3{margin:9px 0 4px}#global h2,#robust h2{margin:12px 0}#global p,#robust p{margin:4px 0 7px}#robust figure{max-width:605px;margin:10px auto}#us figure,#examples figure,#uk figure{max-width:660px}#global figcaption{margin:5px 0}article{break-inside:avoid}}
+</style>
+<nav><b>LABOUR / DATA</b><a href="#brief">Brief</a><a href="#exposure">Exposure</a><a href="#global">Six countries</a><a href="#us">US evidence</a><a href="#examples">Cases</a><a href="#careers">Careers</a><a href="#sources">Methods</a><a href="#uk">Appendix</a><a href="report.pdf">PDF ↓</a></nav>
 <article id="brief">
 <div class="kicker">Labour market research <span>United States · December 2026</span></div>
 <div class="hero"><div><h1>AI Exposure Is<br><em>Not Career Destiny</em></h1><p class="lead">Generative AI, Youth Employment and Future Career Opportunities</p></div>@wave@</div>
@@ -19,35 +33,52 @@
 <h3>Research questions</h3>
 <ol><li>Did higher exposure in 2022 predict weaker relative employment growth for younger workers in the following two years?</li><li>Which highly exposed US occupations still have positive projected growth through 2035?</li><li>How does the comparison change when we consider annual openings and typical entry requirements alongside growth?</li></ol>
 <aside><strong>How to read exposure</strong><p>DAIOE links progress on AI benchmarks to the abilities occupations require. A high percentile indicates greater potential overlap with AI capabilities. It gives no probability of replacement and says little about adoption at a particular employer.</p></aside>
-<footer>AI Exposure Is Not Career Destiny <span>01 / 05</span></footer></article>
-<article id="global">
-<div class="kicker">01 &nbsp; Exposure and cross-country context <span>ISCO-08 · 2020–25</span></div>
-<h2>Similar exposure, different national patterns</h2>
+<footer>AI Exposure Is Not Career Destiny <span>01 / 09</span></footer></article>
+<article id="exposure"><div class="kicker">01 &nbsp; Occupational exposure<span>DAIOE · 2012–25</span></div><h2>What does an exposure rank measure?</h2>
 <p>Among 424 international occupations in 2025, writing and proofreading ranked near the top of the exposure scale. Manual laundry work and roofing ranked near the bottom. These ranks describe potential task overlap within one classification and year.</p>
 <figure><div class="scroll">@exposure@</div><figcaption>Fig. 1 · The three highest and lowest ranks in the DAIOE ISCO-08 file. “Coding” here is part of a clerical occupation.</figcaption></figure>
-<h3>Where did younger workers gain ground?</h3>
-<p>The six-country panel tracks 36 common occupational groups. Within each exposure band, we compare employment growth for ages 15–24 with growth for ages 25+ between 2022 and 2025. A positive gap means youth employment grew faster or declined less.</p>
-<figure><div class="scroll">@countries@</div><figcaption>Fig. 2 · ILOSTAT employment grouped by 2025 exposure. Each line connects two bands in one country. The right column subtracts the low-band gap from the high-band gap. Differences in percentage points (pp). <b>US caution:</b> ILOSTAT flags 71 of 72 US observations in 2025 for series breaks and one as unreliable. The separate US survey analysis uses 2022–24 only.</figcaption></figure>
-<p>In the UK, youth employment in the high band fell 3.86% while adult employment rose 3.06%. The gap was −6.91 pp using unrounded inputs, compared with +10.06 pp in the low band. Australia also had a negative contrast. The other four contrasts were positive, with limited US comparability.</p>
-<p>Both Mexican gaps were negative. The high band lagged less. Applying 2025 ranks retrospectively limits causal interpretation.</p>
-<footer>International context · DAIOE / ILOSTAT <span>02 / 05</span></footer></article>
-<article id="us">
-<div class="kicker">02 &nbsp; US empirical findings <span>CPS · 2022–24</span></div>
-<h2>A weak link with relative growth</h2>
+<h3>How the scores evolved</h3>
+<p>Following the five highest-ranked occupations in 2025 back to 2012 reveals a similar trajectory across fields. The clerical group reached 14.66 index points in 2025, up from 12.56 one year earlier.</p>
+<figure id="fig-trends"><div class="scroll">@trends@</div><figcaption><b>Fig. 2</b> · DAIOE GenAI index levels. Each row uses the same vertical scale. The index has no percentage interpretation.</figcaption></figure>
+<p>All five profiles draw on common AI benchmarks. Changes in benchmark coverage can shift measured exposure. Selecting these occupations by their final-year ranks also limits what the chart tells us about the wider labour market.</p>
+<footer>Exposure · DAIOE / ISCO-08<span>02 / 09</span></footer></article>
+<article id="global"><div class="kicker">02 &nbsp; International context<span>ILOSTAT · 2020–25</span></div><h2>Youth employment across six countries</h2>
+<p>Across 36 common groups, people aged 15–24 accounted for 15.43% of covered employment in Australia in 2025 and 8.31% in France. Differences in occupational mix and participation can affect these shares.</p>
+<figure id="fig-shares"><div class="scroll">@shares@</div><figcaption><b>Fig. 3</b> · Youth share of employment in the common groups (%). Labels show 2025 values. All six panels use the same scale.</figcaption></figure>
+<h3>Where did younger workers gain ground?</h3><p>Within each exposure band, subtract growth at ages 25+ from growth at ages 15–24. A positive gap means youth employment grew faster or declined less.</p>
+<figure><div class="scroll">@countries@</div><figcaption>Fig. 4 · Growth over 2022–25, grouped by 2025 exposure. The right column subtracts the low-band gap from the high-band gap. Differences in percentage points (pp). <b>US caution:</b> ILOSTAT flags 71 of 72 US observations in 2025 for series breaks and one as unreliable. The separate US survey analysis uses 2022–24 only.</figcaption></figure>
+<p>The high-band gap was lower than the low-band gap in the UK and Australia. In Mexico both gaps were negative, although the high band lagged less. The comparison is descriptive.</p>
+<footer>International context · DAIOE / ILOSTAT<span>03 / 09</span></footer></article>
+<article id="us"><div class="kicker">03 &nbsp; US empirical findings<span>CPS · 2022–24</span></div><h2>A weak link with relative growth</h2>
 <p>For each occupation, we subtract employment growth at ages 25–34 from growth at ages 20–24. These narrower age bands make the US comparison distinct from the international exercise. Every occupation receives equal weight.</p>
-<figure><div class="scroll">@scatter@</div><figcaption>Fig. 3 · Each point represents one occupation. Above zero, younger workers gained ground relative to the older group. The horizontal axis uses the 2022 SOC exposure percentile. Source: BLS CPS Table 11b, Census crosswalk and DAIOE.</figcaption></figure>
+<figure id="fig-scatter"><div class="scroll">@scatter@</div><figcaption><b>Fig. 5</b> · One point per occupation. Shape and colour identify exposure thirds. Positive differences indicate stronger relative growth at ages 20–24. Sources include CPS Table 11b, the Census crosswalk and DAIOE.</figcaption></figure>
+<div class="screen" id="picker"><label for="histpick"><b>Inspect a US occupation</b> · Choose a name or tap a point above</label><select id="histpick"></select><output id="histout" aria-live="polite"></output></div>
+<h3>Reading the rank correlation</h3><p>The main sample includes 147 occupations with at least 10,000 workers in each age group in 2022. The Spearman correlation between exposure and the growth gap was −0.089 (two-sided p = 0.2837). The wide vertical spread illustrates why a high exposure rank alone gives little indication of which age group gained ground.</p>
 <h3>A worked example</h3><p>In market research and marketing, employment at ages 20–24 rose from 58,000 to 89,000 (+53.45%). At ages 25–34 it rose from 167,000 to 216,000 (+29.34%). The difference was <b>+24.11 pp</b>. Financial and investment analysts recorded −13.33 pp and software developers −2.47 pp. These are changes in employment stocks across repeated surveys.</p>
-<h3>Does the answer depend on occupation size?</h3>
+<aside><b>What can move the gap?</b><p>A positive gap can arise when the younger group grows or when the older group contracts. The survey includes workers who enter, leave or change age bands between observations.</p></aside>
+<footer>US employment · CPS / DAIOE<span>04 / 09</span></footer></article>
+<article id="robust"><div class="kicker">04 &nbsp; Distribution and sensitivity<span>US · 2022–24</span></div><h2>The middle third had the lowest median</h2>
+<p>The middle half of outcomes in each exposure third spans zero. The high-exposure group has a wider central range than either of the other two groups.</p>
+<figure id="fig-distribution"><div class="scroll">@distribution@</div><figcaption><b>Fig. 6</b> · Each group contains 49 occupations. Boxes span the 25th to 75th percentiles. White ticks mark medians. Whiskers reach the last observations within 1.5 interquartile ranges. Dots show more extreme values.</figcaption></figure>
+<p>The Kruskal–Wallis test gives H = 2.849 and p = 0.2406. The sample provides limited evidence of a difference in rank distributions across the three groups.</p><h3>How much does the size cutoff matter?</h3>
+<figure id="fig-sensitivity"><div class="scroll">@sensitivity@</div><figcaption><b>Fig. 7</b> · Minimum employment in each age band in 2022. Each marker is a separate estimate. The line measures its distance from zero.</figcaption></figure>
 <table><thead><tr><th>2022 minimum per age band</th><th>Occupations</th><th>Spearman ρ</th><th>p-value</th></tr></thead><tbody>
 <tr><td>5,000</td><td>220</td><td>−0.068</td><td>0.3123</td></tr><tr><td><b>10,000 · main</b></td><td><b>147</b></td><td><b>−0.089</b></td><td><b>0.2837</b></td></tr><tr><td>20,000</td><td>95</td><td>+0.085</td><td>0.4109</td></tr></tbody></table>
-<p>The correlation changes sign at the highest cutoff. In the main sample, the median gaps across low, middle and high exposure thirds were +0.03, −6.80 and −5.04 pp respectively. The middle third had the lowest median. A Kruskal–Wallis test across the three groups of 49 gave H = 2.849, p = 0.2406.</p>
-<p>Neither test provides strong evidence of a systematic relationship. A short window, noisy estimates and selective occupational coverage could obscure a real effect. These tests do not establish equivalence or measure predictive accuracy on new data.</p>
-<footer>US evidence · BLS / Census / DAIOE <span>03 / 05</span></footer></article>
+<p>Raising the cutoff to 20,000 changes the sign of the estimate and removes 52 occupations. The samples overlap and differ in composition. All three correlations are small.</p>
+<footer>US employment · Sensitivity checks<span>05 / 09</span></footer></article>
+<article id="examples"><div class="kicker">05 &nbsp; Occupational profiles<span>US · 2022–24</span></div><h2>How the same gap can tell different stories</h2>
+<p>These seven occupations were selected for comparison before applying the main size filter. The examples show how growth in each age group contributes to the gap.</p>
+<figure id="fig-examples"><div class="scroll">@examples@</div><figcaption><b>Fig. 8</b> · Cumulative employment growth by age. The right column subtracts older growth from youth growth. Source: BLS CPS Table 11b. ¹ Includes marketing specialists. ² Below the main employment threshold.</figcaption></figure>
+<h3>A relative gain without an increase in youth employment</h3>
+<p>Among computer programmers, employment at ages 20–24 stayed at 21,000. Employment at ages 25–34 fell from 118,000 to 74,000. The resulting +37.29 pp gap therefore reflects a decline among the older group. In market research, both age groups expanded.</p>
+<h3>When both groups contract</h3><p>Among graphic designers, younger employment fell from 26,000 to 18,000 while the older group declined from 95,000 to 92,000. The resulting gap was −27.61 pp.</p>
+<aside><b>Why use a minimum size?</b><p>For information security analysts, a rise from 7,000 to 15,000 younger workers translates to 114.29% growth. The small base magnifies changes in rounded survey estimates. This occupation is excluded from the main 147.</p></aside>
+<footer>Occupational examples · BLS CPS Table 11b<span>06 / 09</span></footer></article>
 <article id="careers">
-<div class="kicker">03 &nbsp; Career opportunity analysis <span>US projections · 2025–35</span></div>
+<div class="kicker">06 &nbsp; Career opportunity analysis <span>US projections · 2025–35</span></div>
 <h2>Growth and openings tell different stories</h2>
 <p>Of 831 detailed BLS occupations, 819 matched a DAIOE code and 772 had a usable 2025 exposure rank. Requiring a percentile of at least 75 left 197. Projected growth above the all-occupation rate of 3.5% left 85. Requiring no typical related experience left 71. Limiting entry education to a bachelor’s or master’s degree yielded <b>55 occupations</b>.</p>
-<figure><div class="scroll">@careers@</div><figcaption>Fig. 4 · Five examples from the screen. Growth covers the full decade. Openings are annual averages including needs from occupational transfers and labour force exits. Source: BLS Employment Projections, Table 1.2.</figcaption></figure>
+<figure><div class="scroll">@careers@</div><figcaption>Fig. 9 · Five examples from the screen. Growth covers the full decade. Openings are annual averages including needs from occupational transfers and labour force exits. Source: BLS Employment Projections, Table 1.2.</figcaption></figure>
 <p>Logisticians have the fastest projected growth of these five, but accountants and auditors have more than four times as many projected openings each year. A large workforce can generate substantial replacement demand even when net growth is modest.</p>
 <h3>What changes at the point of entry?</h3>
 <div class="scroll"><table><thead><tr><th>Occupation</th><th>AI percentile</th><th>2025 median pay</th><th>Related experience</th></tr></thead><tbody>
@@ -63,8 +94,8 @@
 <div class="scroll"><table><thead><tr><th>Occupation</th><th>AI percentile</th><th>Growth</th><th>Annual openings</th><th>Median USD</th><th>Education</th><th>Experience</th></tr></thead><tbody id="rows"></tbody></table></div>
 <div class="bar"><span id="status" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
 <small>Sorted from highest to lowest. A dash indicates an unavailable score or wage. Search all occupations to see excluded roles. Scroll horizontally on small screens.</small></div>
-<footer>US outlook · BLS / DAIOE <span>04 / 05</span></footer></article>
-<article id="sources"><div class="kicker">04 &nbsp; Research design <span>Data sources &amp; methodology</span></div>
+<footer>US outlook · BLS / DAIOE <span>07 / 09</span></footer></article>
+<article id="sources"><div class="kicker">07 &nbsp; Research design <span>Data sources &amp; methodology</span></div>
 <h2>What the evidence can support</h2>
 <h3>Three different measures of exposure</h3>
 <p><b>International context.</b> The 2020–25 panel contains 1,296 country–year–occupation records. We average 2025 DAIOE <code>genai</code> scores across detailed occupations within each two-digit ISCO group, then divide the 36 groups into thirds. We sum employment before computing growth. All 2,592 employment values match the archived ILOSTAT extract. Of these, 215 carry series breaks and seven are flagged unreliable.</p>
@@ -82,7 +113,42 @@
 <li><a href="https://www.census.gov/topics/employment/industry-occupation/guidance/code-lists.html">US Census Bureau · 2018 occupation code list and SOC crosswalk</a>.</li>
 <li><a href="https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm">BLS · Occupational projections and worker characteristics</a> — Table 1.2, 2025–35. <a href="https://www.bls.gov/emp/documentation/separations.htm">Occupational separations</a>.</li></ol>
 <p class="screen"><a href="report.pdf">English brief (PDF)</a> · <a href="SUMMARY_CN.md">中文摘要</a> · <a href="METHODOLOGY.md">Technical notes</a> · <a href="AUDIT.md">审核记录</a></p>
-<footer>Methods &amp; references <span>05 / 05</span></footer></article>
+<footer>Methods &amp; references <span>08 / 09</span></footer></article>
+<article id="uk"><div class="kicker">A &nbsp; Appendix A<span>United Kingdom · 2022–25</span></div><h2>Inside the UK high-exposure group</h2>
+<p>Across the 12 high-exposure groups in the UK, employment at ages 15–24 fell 3.86% and employment at ages 25+ rose 3.06%. The growth gap was −6.91 pp using unrounded values. The corresponding low-exposure gap was +10.06 pp.</p>
+<figure id="fig-uk"><div class="scroll">@uk@</div><figcaption><b>Fig. A1</b> · UK employment growth by two-digit ISCO-08 code. ICT refers to information and communications technology. The gap is calculated before rounding. Source: ILOSTAT and DAIOE.</figcaption></figure>
+<h3>Different outcomes within the same exposure band</h3><p>General and keyboard clerks recorded a −28.15 pp gap. For legal, social and cultural professionals the gap reached +25.46 pp. Combined age-group totals give larger occupations more influence on aggregate growth.</p>
+<aside><b>Data quality</b><p>ILOSTAT flags the 2022 UK youth estimate for group 62 as unreliable. That group lies outside the 12 shown here. The retrospective exposure bands and changes in workforce composition limit interpretation.</p></aside>
+<footer>Appendix A · UK occupational groups<span>09 / 09</span></footer></article>
+<script>
+const hist=@history@,pick=document.getElementById('histpick')
+const plot=document.querySelector('#fig-scatter svg')
+const dots=Array.from(plot.querySelectorAll('title')).map(t=>t.parentElement)
+function updateHist(){
+  const i=Number(pick.value),r=hist[i]
+  document.getElementById('histout').textContent='AI percentile '+r[1].toFixed(2)+'   ·   Ages 20–24  '+r[2].toFixed(2)+'%   ·   Ages 25–34  '+r[3].toFixed(2)+'%   ·   Gap  '+(r[4]>0?'+':'')+r[4].toFixed(2)+' pp'
+  dots.forEach((e,j)=>e.classList.toggle('active',i===j))
+}
+hist.forEach((r,i)=>{
+  pick.add(new Option(r[0],i))
+  dots[i].dataset.row=i
+  dots[i].onclick=()=>{pick.value=i;updateHist()}
+})
+pick.onchange=updateHist
+pick.value=hist.findIndex(r=>r[0].startsWith('Market research'))
+updateHist()
+const sharePlot=document.querySelector('#fig-shares svg')
+const panels=sharePlot.querySelectorAll('g')
+function arrange(){
+ const narrow=matchMedia('screen and (max-width:740px)').matches
+ sharePlot.setAttribute('viewBox',narrow?'0 0 540 512':'0 0 800 348')
+ panels.forEach((g,i)=>g.setAttribute('transform',narrow?'translate('+((i%2-i%3)*260)+' '+((Math.floor(i/2)-Math.floor(i/3))*166)+')':'translate(0 0)'))
+}
+arrange()
+window.addEventListener('resize',arrange)
+window.addEventListener('beforeprint',()=>{sharePlot.setAttribute('viewBox','0 0 800 348');panels.forEach(g=>g.removeAttribute('transform'))})
+window.addEventListener('afterprint',arrange)
+</script>
 <script>
 const records=@records@,el=id=>document.getElementById(id)
 let offset=0
@@ -106,4 +172,3 @@ el('prev').onclick=()=>{offset-=8;render()}
 el('next').onclick=()=>{offset+=8;render()}
 render()
 </script></html>
-

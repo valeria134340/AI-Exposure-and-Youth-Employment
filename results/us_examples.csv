@@ -1,0 +1,8 @@
+occupation,youth_2022,youth_2024,youth_growth,adult_2022,adult_2024,adult_growth,gap_pp,in_sample
+Software developers,133,129,-3.00751879699,746,742,-0.536193029491,-2.4713257675,True
+Computer programmers,21,21,0,118,74,-37.2881355932,37.2881355932,True
+Information security analysts,7,15,114.285714286,42,70,66.6666666667,47.619047619,False
+Management analysts,46,38,-17.3913043478,252,254,0.793650793651,-18.1849551415,True
+Market research analysts and marketing specialists,58,89,53.4482758621,167,216,29.3413173653,24.1069584968,True
+Graphic designers,26,18,-30.7692307692,95,92,-3.15789473684,-27.6113360324,True
+Customer service representatives,381,385,1.0498687664,684,596,-12.865497076,13.9153658424,True

@@ -170,3 +170,6 @@ if __name__=='__main__':
     (T/'sources.json').write_text(json.dumps(hashes,indent=2))
 
 
+
+if __name__=='__main__':
+    runpy.run_path(str(D/'analysis/exhibits.py'))['derive'](R,D)

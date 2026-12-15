@@ -78,4 +78,13 @@ The 3.5% threshold equals the all-occupations growth figure in the workbook. Use
 
 ## 5. Reproduction boundary
 
-[verify.py](analysis/verify.py) reads local inputs, checks keys and counts, and compares numerical results to the original CSV exports before writing derived tables. [build.py](analysis/build.py) creates SVGs and embeds them and the outlook data into the offline page. The five-page PDF prints the same page without the interactive table. See [README](README.md) for commands. All conclusions refer to the frozen sample. Cross-country coverage is selective, age is an imperfect career-stage proxy, and US employment projections cannot establish demand in China.
+[verify.py](analysis/verify.py) reads local inputs, checks keys and counts, and compares numerical results to the original CSV exports before writing derived tables. [build.py](analysis/build.py) creates SVGs and embeds them and the outlook data into the offline page. The nine-page PDF prints the same page without the interactive table. See [README](README.md) for commands. All conclusions refer to the frozen sample. Cross-country coverage is selective, age is an imperfect career-stage proxy, and US employment projections cannot establish demand in China.
+
+
+## 6. Expanded exhibits
+
+[Chart inputs](analysis/exhibits.py) preserve the original selections. The [five time series](results/trajectories.csv) track 2012–25 index levels for the highest 2025 percentile ranks. Their common scale starts at zero. [Youth employment shares](results/shares.csv) divide the sum of employment at ages 15–24 by the combined employment of both bands within the 36 common groups, then multiply by 100. This denominator omits occupations outside the panel.
+
+The US box plots use linear interpolation for quartiles. Whiskers extend to the most extreme observed values within 1.5 times the interquartile range from the quartiles. Observations beyond the whiskers remain in the analysis. The threshold plot uses the same three samples as the table and shows estimates only.
+
+[US examples](results/us_examples.csv) retain the seven titles originally selected for description. Information security analysts fall below the main threshold. The other six match the main results. [Appendix A](results/uk_detail.csv) includes every high-band UK group. Its individual gaps do not average to the overall gap, which uses separate age-specific aggregate counts.
