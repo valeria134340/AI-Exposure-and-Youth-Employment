@@ -1,0 +1,832 @@
+occupation,soc,growth,wage,education,experience,year,pctl_mid_genai,pctl_mid_g2gen,openings,selected
+Fast food and counter workers,35-3023,5.8,31200,No formal educational credential,None,2025,35.5444297791,37.7972450256,827400,False
+Home health and personal care aides,31-1120,18.1,35800,High school diploma or equivalent,None,,,,760500,False
+Cashiers,41-2011,-6.5,32880,No formal educational credential,None,2025,42.9286613464,44.3053817749,521300,False
+Retail salespersons,41-2031,-0.3,35410,No formal educational credential,None,2025,45.807258606,51.3141441345,520600,False
+Stockers and order fillers,53-7065,8.9,37330,No formal educational credential,None,2025,41.4267845154,42.1777229309,430700,False
+Waiters and waitresses,35-3031,2,35230,No formal educational credential,None,2025,13.5168962479,27.2841053009,423100,False
+"Laborers and freight, stock, and material movers, hand",53-7062,1.8,40240,No formal educational credential,None,2025,5.00625801086,6.38297891617,340500,False
+"Janitors and cleaners, except maids and housekeeping cleaners",37-2011,2.2,36840,No formal educational credential,None,2025,22.5281600952,26.7834796906,321800,False
+Customer service representatives,43-4051,-5.3,44770,High school diploma or equivalent,None,2025,69.8372955322,70.4630813599,289500,False
+General and operations managers,11-1021,5,105770,Bachelor's degree,5 years or more,2025,57.0713386536,59.073841095,285000,False
+"Office clerks, general",43-9061,-6,45010,High school diploma or equivalent,None,2025,70.713394165,68.7108917236,249000,False
+"Cooks, restaurant",35-2014,12.1,37390,No formal educational credential,Less than 5 years,2025,40.0500640869,40.8010025024,218600,False
+Heavy and tractor-trailer truck drivers,53-3032,3.8,58640,Postsecondary nondegree award,None,2025,6.13266563416,3.25406765938,214500,False
+Nursing assistants,31-1131,2.6,42260,Postsecondary nondegree award,None,2025,20.150188446,30.287858963,196200,False
+Registered nurses,29-1141,5.6,97550,Bachelor's degree,None,2025,42.4280357361,44.1802253723,180800,False
+"Teaching assistants, except postsecondary",25-9045,-0.3,36780,"Some college, no degree",None,,,,176200,False
+Maids and housekeeping cleaners,37-2012,0.6,35510,No formal educational credential,None,2025,17.021276474,24.1551933289,175500,False
+First-line supervisors of food preparation and serving workers,35-1012,5.4,44080,High school diploma or equivalent,Less than 5 years,2025,34.6683349609,38.1727142334,171500,False
+"Secretaries and administrative assistants, except legal, medical, and executive",43-6014,-6,47540,High school diploma or equivalent,None,2025,82.8535690308,89.2365493774,163900,False
+Security guards,33-9032,0.9,38020,High school diploma or equivalent,None,2025,35.6695861816,31.4142684937,156000,False
+Childcare workers,39-9011,-2,34980,High school diploma or equivalent,None,2025,42.3028793335,45.4317893982,150300,False
+Landscaping and groundskeeping workers,37-3011,4.7,39150,No formal educational credential,None,2025,4.00500631332,5.13141441345,149500,False
+"Maintenance and repair workers, general",49-9071,4.2,49590,High school diploma or equivalent,None,2025,31.6645812988,27.0337924957,148700,False
+"Bookkeeping, accounting, and auditing clerks",43-3031,-5.6,50670,"Some college, no degree",None,2025,84.2302856445,74.7183990479,144100,False
+Miscellaneous assemblers and fabricators,51-2090,1.1,44650,High school diploma or equivalent,None,,,,138700,False
+Food preparation workers,35-2021,-3,35320,No formal educational credential,None,2025,26.7834796906,29.4117641449,135700,False
+First-line supervisors of office and administrative support workers,43-1011,0.1,69500,High school diploma or equivalent,Less than 5 years,2025,64.8310394287,65.7071304321,127400,False
+Bartenders,35-3011,5,34340,No formal educational credential,None,2025,27.6595745087,33.9173965454,121200,False
+Construction laborers,47-2061,7.3,47120,No formal educational credential,None,2025,3.87984991074,5.88235282898,120000,False
+"Sales representatives of services, except advertising, insurance, financial services, and travel",41-3091,2.7,69990,High school diploma or equivalent,None,2025,87.2340393066,84.3554458618,115700,False
+Accountants and auditors,13-2011,5,83680,Bachelor's degree,None,2025,89.987487793,85.6070098877,115300,True
+First-line supervisors of retail sales workers,41-1011,-3.7,48520,High school diploma or equivalent,Less than 5 years,2025,36.2953681946,39.6745948792,113500,False
+Medical assistants,31-9092,12.9,45690,Postsecondary nondegree award,None,2025,50.563205719,50.9386749268,109700,False
+Light truck drivers,53-3033,6.3,44860,High school diploma or equivalent,None,2025,13.767209053,11.138923645,107200,False
+"Hosts and hostesses, restaurant, lounge, and coffee shop",35-9031,3.4,31200,No formal educational credential,None,2025,40.926158905,45.0563201904,107100,False
+Receptionists and information clerks,43-4171,-1.7,38010,High school diploma or equivalent,None,2025,74.7183990479,75.0938644409,105100,False
+"Managers, all other",11-9199,4.9,141900,Bachelor's degree,Less than 5 years,2025,73.466835022,71.7146453857,100900,False
+Amusement and recreation attendants,39-3091,3.7,32150,No formal educational credential,None,2025,24.6558189392,34.6683349609,100400,False
+"Sales representatives, wholesale and manufacturing, except technical and scientific products",41-4012,-0.9,72080,High school diploma or equivalent,None,2025,64.3304138184,67.8347930908,99800,False
+"Business operations specialists, all other",13-1199,3.9,83050,Bachelor's degree,None,2025,85.8573226929,83.7296600342,98700,True
+Dining room and cafeteria attendants and bartender helpers,35-9011,5.3,33980,No formal educational credential,None,2025,3.00375461578,6.25782251358,95300,False
+Software developers,15-1252,10.2,135980,Bachelor's degree,None,2025,98.6232757568,96.7459335327,95300,True
+Management analysts,13-1111,10.1,101860,Bachelor's degree,Less than 5 years,2025,92.3654556274,96.2453079224,94100,False
+Medical secretaries and administrative assistants,43-6013,4.8,45930,High school diploma or equivalent,None,2025,78.9737167358,84.605758667,89200,False
+"Elementary school teachers, except special education",25-2021,-0.4,63970,Bachelor's degree,None,2025,73.9674606323,76.3454284668,87500,False
+"Cooks, fast food",35-2011,0.6,30890,No formal educational credential,None,2025,31.2891120911,40.3003768921,86400,False
+Market research analysts and marketing specialists,13-1161,7,78760,Bachelor's degree,None,2025,98.3729629517,97.7471847534,82000,True
+Project management specialists,13-1082,6.7,102320,Bachelor's degree,None,2025,84.7309112549,82.1026306152,76500,True
+Human resources specialists,13-1071,6.4,75940,Bachelor's degree,None,2025,91.7396774292,94.1176452637,73700,True
+"Hairdressers, hairstylists, and cosmetologists",39-5012,7.7,35790,Postsecondary nondegree award,None,2025,45.9324150085,45.5569458008,73400,False
+Electricians,47-2111,9.2,63190,High school diploma or equivalent,None,2025,31.5394248962,27.4092617035,72700,False
+"Farmworkers and laborers, crop, nursery, and greenhouse",45-2092,-2.4,35660,No formal educational credential,None,2025,5.13141441345,7.25907373428,72500,False
+"Farmers, ranchers, and other agricultural managers",11-9013,-3.4,89900,High school diploma or equivalent,5 years or more,2025,43.679599762,43.1789741516,70800,False
+Dishwashers,35-9021,-1,34810,No formal educational credential,None,2025,4.13016271591,5.6320400238,68900,False
+Exercise trainers and group fitness instructors,39-9031,7.3,47160,High school diploma or equivalent,None,2025,1.75219023228,9.76220321655,68000,False
+Recreation workers,39-9032,4.3,36560,High school diploma or equivalent,None,2025,40.4255332947,44.5556945801,67000,False
+First-line supervisors of construction trades and extraction workers,47-1011,5,79920,High school diploma or equivalent,5 years or more,2025,35.0438041687,34.1677093506,67000,False
+"Inspectors, testers, sorters, samplers, and weighers",51-9061,2.5,48570,High school diploma or equivalent,None,2025,57.9474334717,55.3191490173,66700,False
+"Preschool teachers, except special education",25-2011,4.5,38140,Associate's degree,None,2025,56.8210258484,62.0775985718,66700,False
+Automotive service technicians and mechanics,49-3023,5,50620,Postsecondary nondegree award,None,2025,17.8973712921,19.3992481232,66200,False
+Financial managers,11-3031,9.7,166570,Bachelor's degree,5 years or more,2025,81.8523178101,78.9737167358,65600,False
+"Substitute teachers, short-term",25-3031,2,41670,Bachelor's degree,None,2025,78.3479385376,83.479347229,65000,False
+Industrial truck and tractor operators,53-7051,1.5,46420,No formal educational credential,None,2025,2.75344181061,0.625782251358,64700,False
+"Secondary school teachers, except special and career/technical education",25-2031,-0.2,72040,Bachelor's degree,None,2025,73.2165222168,73.9674606323,63500,False
+"Cooks, institution and cafeteria",35-2012,2.8,37450,No formal educational credential,None,2025,34.2928657532,36.9211502075,62900,False
+Carpenters,47-2031,3.9,60580,High school diploma or equivalent,None,2025,14.8936166763,14.7684602737,62800,False
+Animal caretakers,39-2021,12.1,35360,High school diploma or equivalent,None,2025,39.9249076843,42.9286613464,62800,False
+Medical and health services managers,11-9111,24.2,123860,Bachelor's degree,Less than 5 years,2025,69.7121429443,69.3366699219,62300,False
+"Packers and packagers, hand",53-7064,-5,36280,No formal educational credential,None,2025,10.7634544373,15.3942432404,61800,False
+"Shipping, receiving, and inventory clerks",43-5071,-7.6,45260,High school diploma or equivalent,None,2025,41.3016281128,36.6708374023,61300,False
+First-line supervisors of production and operating workers,51-1011,1.8,74450,High school diploma or equivalent,Less than 5 years,2025,41.9274101257,42.5531921387,61000,False
+"Bus drivers, school",53-3051,0.7,47920,High school diploma or equivalent,None,2025,29.1614513397,17.5219020844,56500,False
+"First-line supervisors of transportation and material moving workers, except aircraft cargo handling supervisors",53-1047,3,62890,High school diploma or equivalent,Less than 5 years,,,,54900,False
+Computer and information systems managers,11-3021,15.8,175140,Bachelor's degree,5 years or more,2025,77.9724655151,77.8473129272,53500,False
+Dental assistants,31-9091,7.4,48070,Postsecondary nondegree award,None,2025,32.7909889221,38.5481834412,53000,False
+Licensed practical and licensed vocational nurses,29-2061,3,64400,Postsecondary nondegree award,None,2025,17.6470584869,27.5344181061,51800,False
+Police and sheriff's patrol officers,33-3051,3.5,76210,High school diploma or equivalent,None,2025,7.38423013687,10.2628288269,51500,False
+Cleaners of vehicles and equipment,53-7061,3.9,35830,No formal educational credential,None,2025,6.75844812393,6.75844812393,51500,False
+"Substance abuse, behavioral disorder, and mental health counselors",21-1018,18.4,59350,Master's degree,None,,,,50500,False
+Self-enrichment teachers,25-3021,3.5,46800,High school diploma or equivalent,Less than 5 years,2025,63.4543190002,68.5857315063,50000,False
+Construction managers,11-9021,9.1,114990,Bachelor's degree,None,2025,68.3354187012,62.8285369873,49700,False
+Social and human service assistants,21-1093,7.4,45930,High school diploma or equivalent,None,2025,49.1864814758,52.3153953552,48900,False
+"First-line supervisors of mechanics, installers, and repairers",49-1011,4.1,79860,High school diploma or equivalent,Less than 5 years,2025,36.7959938049,35.9198989868,48900,False
+"Food servers, nonrestaurant",35-3041,4.5,35360,No formal educational credential,None,2025,38.297870636,41.1764717102,48800,False
+Sales managers,11-2022,4.5,148270,Bachelor's degree,Less than 5 years,2025,65.5819778442,66.5832290649,47300,False
+Buyers and purchasing agents,13-1020,6,77710,Bachelor's degree,None,,,,47200,False
+Counter and rental clerks,41-2021,3,41300,No formal educational credential,None,2025,45.0563201904,48.5606994629,46100,False
+Training and development specialists,13-1151,10.8,69280,Bachelor's degree,Less than 5 years,2025,71.4643325806,73.2165222168,46000,False
+Driver/sales workers,53-3031,7.9,38770,High school diploma or equivalent,None,2025,17.7722148895,21.1514396667,45500,False
+"Lifeguards, ski patrol, and other recreational protective service workers",33-9092,5.5,33580,No formal educational credential,None,2025,33.4167709351,34.9186477661,45400,False
+Pharmacy technicians,29-2052,6.4,45750,High school diploma or equivalent,None,2025,52.9411773682,51.8147697449,44700,False
+Industrial machinery mechanics,49-9041,17.8,64520,High school diploma or equivalent,None,2025,11.6395492554,11.5143928528,44400,False
+Executive secretaries and executive administrative assistants,43-6011,0,76590,High school diploma or equivalent,Less than 5 years,2025,76.4705886841,74.0926132202,43300,False
+Insurance sales agents,41-3021,3.3,62280,High school diploma or equivalent,None,2025,79.9749679565,80.4755935669,43100,False
+"Plumbers, pipefitters, and steamfitters",47-2152,6.8,63800,High school diploma or equivalent,None,2025,21.7772216797,20.6508140564,42000,False
+Packaging and filling machine operators and tenders,51-9111,4.1,43220,High school diploma or equivalent,None,2025,15.0187730789,15.6445560455,41400,False
+Paralegals and legal assistants,23-2011,-0.3,62890,Associate's degree,None,2025,96.9962463379,98.6232757568,40800,False
+"Heating, air conditioning, and refrigeration mechanics and installers",49-9021,10.9,61010,Postsecondary nondegree award,None,2025,27.2841053009,24.5306625366,40600,False
+"Welders, cutters, solderers, and brazers",51-4121,2.4,53750,High school diploma or equivalent,None,2025,16.7709636688,13.2665834427,40300,False
+Computer user support specialists,15-1232,-3.5,61860,"Some college, no degree",None,2025,67.0838546753,66.4580688477,39700,False
+Operating engineers and other construction equipment operators,47-2073,4.6,59850,High school diploma or equivalent,None,2025,13.0162706375,9.26157665253,39200,False
+"Middle school teachers, except special and career/technical education",25-2022,-0.4,64370,Bachelor's degree,None,2025,74.0926132202,75.2190246582,38800,False
+Food service managers,11-9051,5.8,69390,High school diploma or equivalent,Less than 5 years,2025,36.9211502075,42.3028793335,38800,False
+Billing and posting clerks,43-3021,-0.1,48500,High school diploma or equivalent,None,2025,89.8623275757,87.2340393066,37000,False
+"Property, real estate, and community association managers",11-9141,3.7,69990,High school diploma or equivalent,Less than 5 years,2025,77.0963668823,77.72215271,36900,False
+Bakers,51-3011,5.5,37160,No formal educational credential,None,2025,52.5657081604,50.6883621216,36500,False
+Coaches and scouts,27-2022,6.1,47320,Bachelor's degree,None,2025,38.0475578308,42.6783485413,36400,False
+"Hotel, motel, and resort desk clerks",43-4081,1.8,35070,High school diploma or equivalent,None,2025,59.5744667053,63.7046318054,35500,False
+Shuttle drivers and chauffeurs,53-3053,7.1,37290,No formal educational credential,None,2025,19.3992481232,12.3904876709,35500,False
+"Securities, commodities, and financial services sales agents",41-3031,1.4,78660,Bachelor's degree,None,2025,77.8473129272,79.3491897583,35100,False
+Tutors,25-3041,-0.2,43350,"Some college, no degree",None,2025,78.3479385376,83.479347229,34200,False
+Marketing managers,11-2021,6.9,166790,Bachelor's degree,5 years or more,2025,82.3529434204,81.2265319824,34000,False
+"Child, family, and school social workers",21-1021,4.4,59550,Bachelor's degree,None,2025,50.0625801086,54.3178977966,33900,False
+Computer systems analysts,15-1211,7.9,105850,Bachelor's degree,None,2025,92.8660812378,90.8635787964,32900,True
+Compliance officers,13-1041,3.8,80730,Bachelor's degree,None,2025,65.9574432373,63.829788208,32700,False
+"Production, planning, and expediting clerks",43-5061,-1.3,59650,High school diploma or equivalent,None,2025,76.3454284668,74.4680862427,32600,False
+Real estate sales agents,41-9022,1.7,52830,High school diploma or equivalent,None,2025,54.4430541992,52.1902389526,32600,False
+First-line supervisors of housekeeping and janitorial workers,37-1011,3.2,49100,High school diploma or equivalent,Less than 5 years,2025,29.7872333527,35.0438041687,30800,False
+Parts salespersons,41-2022,3,38630,No formal educational credential,None,2025,43.3041305542,44.9311637878,30000,False
+Nurse practitioners,29-1171,41,132300,Master's degree,None,2025,38.9236564636,42.0525665283,29400,False
+Lawyers,23-1011,4.7,159670,Doctoral or professional degree,None,2025,76.2202758789,80.350440979,28700,False
+Correctional officers and jailers,33-3012,-7.4,58940,High school diploma or equivalent,None,2025,6.38297891617,10.8886108398,28400,False
+Laundry and dry-cleaning workers,51-6011,4.3,34890,No formal educational credential,None,2025,22.4030036926,29.5369205475,28200,False
+"Educational, guidance, and career counselors and advisors",21-1012,2.9,64330,Master's degree,None,2025,62.5782241821,66.2077560425,27800,False
+"Production workers, all other",51-9199,0.8,40110,High school diploma or equivalent,None,2025,10.2628288269,9.13642024994,27300,False
+"Ushers, lobby attendants, and ticket takers",39-3031,0.9,32910,No formal educational credential,None,2025,44.4305381775,43.679599762,27300,False
+"Computer occupations, all other",15-1299,5.1,116580,Bachelor's degree,None,2025,77.72215271,74.3429260254,27000,False
+Tellers,43-3071,-13.2,43030,High school diploma or equivalent,None,2025,58.3229026794,58.8235282898,26800,False
+Firefighters,33-2011,3.7,59280,Postsecondary nondegree award,None,2025,2.37797236443,2.37797236443,26800,False
+Logisticians,13-1081,17.6,82320,Bachelor's degree,None,2025,93.4918670654,89.3617019653,26600,True
+"Farmworkers, farm, ranch, and aquacultural animals",45-2093,-3.2,36670,No formal educational credential,None,2025,15.1439294815,16.7709636688,26600,False
+Machinists,51-4041,1,58750,High school diploma or equivalent,None,2025,27.0337924957,24.6558189392,26100,False
+"Electrical, electronic, and electromechanical assemblers, except coil winders, tapers, and finishers",51-2028,5,45850,High school diploma or equivalent,None,,,,25900,False
+"Teaching assistants, postsecondary",25-9044,2.7,42910,Bachelor's degree,None,2025,89.3617019653,95.744682312,25700,False
+Chefs and head cooks,35-1011,6.6,62470,High school diploma or equivalent,5 years or more,2025,35.4192733765,39.0488128662,25200,False
+"Health specialties teachers, postsecondary",25-1071,17.9,107310,Doctoral or professional degree,Less than 5 years,2025,81.1013793945,87.4843521118,24900,False
+"Painters, construction and maintenance",47-2141,3,49400,No formal educational credential,None,2025,11.2640800476,12.1401748657,24900,False
+Data scientists,15-2051,34.6,120230,Bachelor's degree,None,2025,,,24800,False
+Financial and investment analysts,13-2051,7.2,102740,Bachelor's degree,None,2025,99.3742141724,99.1239013672,24700,True
+Bus and truck mechanics and diesel engine specialists,49-3031,3.6,61770,High school diploma or equivalent,None,2025,16.6458072662,15.2690858841,24400,False
+"First-line supervisors of landscaping, lawn service, and groundskeeping workers",37-1012,4,58430,High school diploma or equivalent,Less than 5 years,2025,28.6608257294,32.2903633118,23900,False
+Couriers and messengers,43-5021,8,39200,High school diploma or equivalent,None,2025,18.2728404999,18.6483097076,23800,False
+"Sales representatives, wholesale and manufacturing, technical and scientific products",41-4011,1.2,104920,Bachelor's degree,None,2025,65.456817627,66.9587020874,23600,False
+Veterinary assistants and laboratory animal caretakers,31-9096,9.1,38150,High school diploma or equivalent,None,2025,30.5381717682,32.1652069092,23200,False
+Instructional coordinators,25-9031,1.6,77440,Master's degree,5 years or more,2025,80.350440979,80.7259063721,23100,False
+Food batchmakers,51-3092,6.5,42290,High school diploma or equivalent,None,2025,37.0463066101,36.4205245972,23100,False
+Industrial engineers,17-2112,12.4,102440,Bachelor's degree,None,2025,88.1101379395,83.9799728394,23100,True
+Public relations specialists,27-3031,1.8,74750,Bachelor's degree,None,2025,78.0976257324,83.2290344238,23000,False
+Civil engineers,17-2051,6.4,100840,Bachelor's degree,None,2025,91.8648300171,86.8585739136,22700,True
+"Protective service workers, all other",33-9099,3,42540,High school diploma or equivalent,None,2025,49.4993743896,47.4968719482,22600,False
+Administrative services managers,11-3012,5.2,114130,Bachelor's degree,Less than 5 years,2025,64.6433029175,64.7684631348,22000,False
+Manicurists and pedicurists,39-5092,9.2,35760,Postsecondary nondegree award,None,2025,55.3191490173,54.9436798096,21900,False
+First-line supervisors of non-retail sales workers,41-1012,0.5,87520,High school diploma or equivalent,Less than 5 years,2025,74.8435516357,72.7158966064,21700,False
+"Bus drivers, transit and intercity",53-3052,4.1,59050,High school diploma or equivalent,None,2025,9.38673305511,5.38172721863,21100,False
+"Claims adjusters, examiners, and investigators",13-1031,-5.5,78000,High school diploma or equivalent,None,2025,81.4768447876,76.9712142944,20900,False
+Helpers--production workers,51-9198,-8.2,39070,High school diploma or equivalent,None,2025,10.6382980347,10.7634544373,20900,False
+Clinical laboratory technologists and technicians,29-2010,2.7,62930,Bachelor's degree,None,,,,20800,False
+"Education administrators, kindergarten through secondary",11-9032,-0.3,105870,Master's degree,5 years or more,2025,64.2052536011,65.8322906494,20600,False
+Massage therapists,31-9011,15.3,58450,Postsecondary nondegree award,None,2025,32.4155197144,41.4267845154,20400,False
+Taxi drivers,53-3054,11.5,42100,No formal educational credential,None,2025,11.764705658,8.76095104218,20400,False
+Postal service mail carriers,43-5052,-0.3,60550,No formal educational credential,None,2025,18.3979969025,20.150188446,19600,False
+Clergy,21-2011,2.4,60810,Bachelor's degree,None,2025,51.9399261475,59.4493103027,19200,False
+"Office and administrative support workers, all other",43-9199,-7.3,45670,High school diploma or equivalent,None,2025,,,19100,False
+Chief executives,11-1011,3.2,213990,Bachelor's degree,5 years or more,2025,75.4693374634,75.5944900513,19100,False
+Flight attendants,53-2031,8.8,63580,High school diploma or equivalent,Less than 5 years,2025,9.01126384735,17.7722148895,18500,False
+Social and community service managers,11-9151,7.2,80390,Bachelor's degree,Less than 5 years,2025,55.9449310303,58.0725898743,18500,False
+Physical therapist assistants,31-2021,23,68380,Associate's degree,None,2025,40.3003768921,43.4292869568,18500,False
+"Transportation, storage, and distribution managers",11-3071,6.1,107230,High school diploma or equivalent,5 years or more,2025,70.5882339478,69.0863571167,18300,False
+"Installation, maintenance, and repair workers, all other",49-9099,2.6,49230,High school diploma or equivalent,None,2025,26.032541275,21.0262832642,18300,False
+Legal secretaries and administrative assistants,43-6012,-5.2,55570,High school diploma or equivalent,None,2025,94.8685836792,95.1188964844,18100,False
+Phlebotomists,31-9097,6.8,45230,Postsecondary nondegree award,None,2025,42.8035049438,42.4280357361,18000,False
+Mechanical engineers,17-2141,11.2,104110,Bachelor's degree,None,2025,85.9824752808,79.8498153687,17800,True
+Cost estimators,13-1051,-3.1,78740,Bachelor's degree,None,2025,94.7434310913,89.8623275757,17600,False
+Insurance claims and policy processing clerks,43-9041,-1.9,49230,High school diploma or equivalent,None,2025,85.1063842773,82.8535690308,17500,False
+Musicians and singers,27-2042,0.3,,No formal educational credential,None,2025,53.5669593811,60.575717926,17400,False
+"Cooks, short order",35-2015,-5.2,35880,No formal educational credential,None,2025,35.2941169739,35.7947425842,17400,False
+Crossing guards and flaggers,33-9091,3.5,38100,No formal educational credential,None,2025,21.0262832642,27.7847309113,17300,False
+Merchandise displayers and window trimmers,27-1026,2.7,39390,High school diploma or equivalent,None,2025,45.181476593,48.1852302551,17200,False
+"Court, municipal, and license clerks",43-4031,3.4,48700,High school diploma or equivalent,None,2025,83.1038818359,87.9849777222,17100,False
+Loan officers,13-2072,1.1,76690,Bachelor's degree,Less than 5 years,2025,78.7234039307,79.9749679565,17100,False
+Personal financial advisors,13-2052,1.4,105070,Bachelor's degree,None,2025,84.1051330566,84.8560714722,17100,False
+Occupational health and safety specialists,19-5011,18.5,90150,Bachelor's degree,None,2025,63.3291625977,59.3241539001,17100,False
+"Meat, poultry, and fish cutters and trimmers",51-3022,5.7,38300,No formal educational credential,None,2025,13.1414270401,18.3979969025,17000,False
+Psychiatric technicians,29-2053,22.3,45130,Postsecondary nondegree award,Less than 5 years,2025,37.1714630127,41.9274101257,17000,False
+Industrial production managers,11-3051,2.6,126060,Bachelor's degree,5 years or more,2025,54.3178977966,53.0663337708,17000,False
+Healthcare social workers,21-1022,8.5,67880,Master's degree,None,2025,59.3241539001,64.2052536011,16900,False
+Human resources managers,11-3121,5.5,149280,Bachelor's degree,5 years or more,2025,71.2140197754,71.3391723633,16800,False
+"Meeting, convention, and event planners",13-1121,5.8,61160,Bachelor's degree,None,2025,57.5719642639,59.1989974976,16800,False
+Residential advisors,39-9041,3.5,42240,High school diploma or equivalent,None,2025,58.6983718872,62.7033805847,16500,False
+Parking attendants,53-6021,2,35150,No formal educational credential,None,2025,19.8998756409,12.6408014297,16400,False
+"Special education teachers, kindergarten and elementary school",25-2052,-0.4,65120,Bachelor's degree,None,,,,16400,False
+"Dispatchers, except police, fire, and ambulance",43-5032,-0.7,50340,High school diploma or equivalent,None,2025,74.3429260254,72.5907363892,16000,False
+Graphic designers,27-1024,-1.7,62960,Bachelor's degree,None,2025,96.7459335327,96.8710861206,16000,False
+"Teachers and instructors, all other",25-3099,-0.2,66140,Bachelor's degree,None,2025,78.3479385376,83.479347229,15700,False
+Refuse and recyclable material collectors,53-7081,2.1,49690,No formal educational credential,None,2025,8.38548183441,8.38548183441,15500,False
+"Coating, painting, and spraying machine setters, operators, and tenders",51-9124,2.5,48250,High school diploma or equivalent,None,2025,13.8923654556,11.6395492554,15300,False
+Butchers and meat cutters,51-3021,2.4,40140,No formal educational credential,None,2025,13.6420526505,18.7734661102,15100,False
+"Mobile heavy equipment mechanics, except engines",49-3042,6.7,65510,High school diploma or equivalent,None,2025,13.3917398453,11.8898620605,15000,False
+Dental hygienists,29-1292,8,98100,Associate's degree,None,2025,32.9161453247,36.7959938049,15000,False
+"Information and record clerks, all other",43-4199,0.8,49500,High school diploma or equivalent,None,2025,,,15000,False
+Architectural and engineering managers,11-9041,5.5,171270,Bachelor's degree,5 years or more,2025,75.5944900513,71.2140197754,14900,False
+Construction and building inspectors,47-4011,0,74690,High school diploma or equivalent,5 years or more,2025,66.5832290649,60.7008743286,14800,False
+"Education administrators, postsecondary",11-9033,1.8,104590,Master's degree,Less than 5 years,2025,75.2190246582,78.5982513428,14500,False
+"Personal care and service workers, all other",39-9099,5.9,41600,High school diploma or equivalent,None,2025,,,14400,False
+Facilities managers,11-3013,4.6,106660,Bachelor's degree,Less than 5 years,2025,64.6433029175,64.7684631348,14200,False
+Skincare specialists,39-5094,8.8,45330,Postsecondary nondegree award,None,2025,53.4418029785,58.6983718872,14200,False
+Information security analysts,15-1212,21,129180,Bachelor's degree,Less than 5 years,2025,92.7409286499,90.6132659912,14100,False
+"Healthcare support workers, all other",31-9099,4.8,48430,High school diploma or equivalent,None,2025,50.1877365112,53.1914901733,14100,False
+Medical records specialists,29-2072,7.8,51140,Postsecondary nondegree award,None,2025,87.4843521118,83.8548202515,14000,False
+Chemical equipment operators and tenders,51-9011,3.6,58040,High school diploma or equivalent,None,2025,34.5431785583,32.7909889221,13900,False
+Emergency medical technicians,29-2042,5.8,44470,Postsecondary nondegree award,None,2025,12.0775966644,13.9549436569,13800,False
+"Molding, coremaking, and casting machine setters, operators, and tenders, metal and plastic",51-4072,-3.4,44350,High school diploma or equivalent,None,2025,18.7734661102,19.148935318,13800,False
+Pest control workers,37-2021,5.5,45250,High school diploma or equivalent,None,2025,24.0300369263,22.1526908875,13700,False
+Cement masons and concrete finishers,47-2051,1.6,57020,No formal educational credential,None,2025,5.75719642639,3.50438046455,13600,False
+"Helpers--installation, maintenance, and repair workers",49-9098,5.3,39630,High school diploma or equivalent,None,2025,10.1376724243,9.63704586029,13600,False
+School bus monitors,33-9094,-1.9,35100,High school diploma or equivalent,None,2025,49.4993743896,47.4968719482,13400,False
+Veterinary technologists and technicians,29-2056,9.4,47380,Associate's degree,None,2025,39.6745948792,41.6770973206,13400,False
+Network and computer systems administrators,15-1244,-4.1,99130,Bachelor's degree,None,2025,79.4743423462,75.3441772461,13400,False
+Physical therapists,29-1123,11.9,102760,Doctoral or professional degree,None,2025,42.5531921387,46.4330406189,13400,False
+Gambling dealers,39-3011,3.4,34320,High school diploma or equivalent,None,2025,46.6833534241,46.5581970215,13300,False
+"Cutting, punching, and press machine setters, operators, and tenders, metal and plastic",51-4031,-10.5,46330,High school diploma or equivalent,None,2025,21.4017524719,18.5231533051,13200,False
+"Interviewers, except eligibility and loan",43-4111,-10.4,45920,High school diploma or equivalent,None,2025,76.0951156616,79.5995025635,13200,False
+"Sales and related workers, all other",41-9099,1.1,48280,High school diploma or equivalent,None,2025,,,13100,False
+"Directors, religious activities and education",21-2021,3.3,52100,Bachelor's degree,Less than 5 years,2025,74.968711853,78.2227783203,13000,False
+Radiologic technologists and technicians,29-2034,5,80110,Associate's degree,None,2025,35.7947425842,38.0475578308,13000,False
+Automotive and watercraft service attendants,53-6031,3.8,35670,No formal educational credential,None,2025,7.1339173317,10.3879852295,12900,False
+Tire repairers and changers,49-3093,3.4,37710,High school diploma or equivalent,None,2025,4.50563192368,5.75719642639,12900,False
+"Educational instruction and library workers, all other",25-9099,1.8,50890,Bachelor's degree,None,2025,,,12700,False
+"Eligibility interviewers, government programs",43-4061,1.6,54210,High school diploma or equivalent,None,2025,77.3466796875,81.1013793945,12700,False
+Automotive body and related repairers,49-3021,3.7,54890,High school diploma or equivalent,None,2025,23.1539421082,21.6520652771,12600,False
+Librarians and media collections specialists,25-4022,2.6,68270,Master's degree,None,2025,73.0913619995,71.4643325806,12600,False
+Computer numerically controlled tool operators,51-9161,-9.4,50690,High school diploma or equivalent,None,2025,16.1451816559,13.3917398453,12500,False
+"Postsecondary teachers, all other",25-1199,2,77640,Doctoral or professional degree,None,2025,,,12500,False
+Mental health and substance abuse social workers,21-1023,10.3,60280,Master's degree,None,2025,59.4493103027,63.9549446106,12500,False
+Speech-language pathologists,29-1127,16.6,97870,Master's degree,None,2025,67.2090148926,69.5869827271,12500,False
+Pharmacists,29-1051,5.2,140910,Doctoral or professional degree,None,2025,58.448059082,58.9486846924,12500,False
+"Health technologists and technicians, all other",29-2099,5.9,50290,Postsecondary nondegree award,None,2025,43.9299125671,43.3041305542,12400,False
+"Library assistants, clerical",43-4121,-6.4,36910,High school diploma or equivalent,None,2025,57.6971206665,58.448059082,12300,False
+Art directors,27-1011,4.2,114850,Bachelor's degree,5 years or more,2025,88.9862365723,86.9837265015,12200,False
+Printing press operators,51-5112,-8.7,45780,High school diploma or equivalent,None,2025,33.9173965454,31.914894104,12100,False
+"Religious workers, all other",21-2099,1.5,45280,Bachelor's degree,None,2025,,,12100,False
+Producers and directors,27-2012,4,90360,Bachelor's degree,Less than 5 years,2025,73.842300415,73.842300415,12100,False
+First-line supervisors of personal service workers,39-1022,6.3,48590,High school diploma or equivalent,Less than 5 years,2025,53.2540664673,57.50938797,12000,False
+Roofers,47-2181,5.3,55440,No formal educational credential,None,2025,2.8785982132,3.00375461578,12000,False
+Writers and authors,27-3043,-0.3,76910,Bachelor's degree,None,2025,99.4993743896,99.6245269775,11900,False
+"Kindergarten teachers, except special education",25-2012,-0.3,62680,Bachelor's degree,None,2025,70.4630813599,73.3416748047,11900,False
+Tour and travel guides,39-7010,6.3,38120,High school diploma or equivalent,None,,,,11900,False
+Highway maintenance workers,47-4051,3.4,50260,High school diploma or equivalent,None,2025,4.38047552109,4.2553191185,11800,False
+Ophthalmic medical technicians,29-2057,21.4,45570,Postsecondary nondegree award,None,2025,54.0675849915,53.5669593811,11800,False
+"Food preparation and serving related workers, all other",35-9099,5.5,35840,No formal educational credential,None,2025,,,11800,False
+Reservation and transportation ticket agents and travel clerks,43-4181,2.5,44390,High school diploma or equivalent,None,2025,47.1839790344,49.6871070862,11800,False
+"Multiple machine tool setters, operators, and tenders, metal and plastic",51-4081,0.6,47180,High school diploma or equivalent,None,2025,24.5306625366,25.6570720673,11600,False
+"Community and social service specialists, all other",21-1099,5.5,56730,Bachelor's degree,None,2025,,,11600,False
+Physician assistants,29-1071,21.1,135880,Master's degree,None,2025,44.9311637878,44.0550689697,11500,False
+Payroll and timekeeping clerks,43-3051,-15.9,58260,High school diploma or equivalent,None,2025,95.1188964844,89.4868621826,11400,False
+Demonstrators and product promoters,41-9011,0.2,39320,No formal educational credential,None,2025,51.5644569397,53.9424285889,11400,False
+Electrical engineers,17-2071,9.9,120630,Bachelor's degree,None,2025,91.3642044067,89.1113891602,11400,True
+Aircraft mechanics and service technicians,49-3011,5.4,79870,Postsecondary nondegree award,None,2025,32.1652069092,29.0362949371,11400,False
+"Telecommunications equipment installers and repairers, except line installers",49-2022,-3.3,63890,Postsecondary nondegree award,None,2025,27.7847309113,23.0287857056,11300,False
+"Airline pilots, copilots, and flight engineers",53-2011,8.3,232140,Bachelor's degree,Less than 5 years,2025,14.2678346634,8.26032543182,11200,False
+Bill and account collectors,43-3011,-10.4,47030,High school diploma or equivalent,None,2025,75.0938644409,75.9699630737,11200,False
+"Life, physical, and social science technicians, all other",19-4099,4.4,62280,Associate's degree,None,2025,70.3379211426,64.3304138184,11200,False
+Electrical power-line installers and repairers,49-9051,10.3,95320,High school diploma or equivalent,None,2025,15.3942432404,16.1451816559,10900,False
+Library technicians,25-4031,-6.4,44580,Postsecondary nondegree award,None,2025,56.946182251,56.6958694458,10800,False
+Medical equipment preparers,31-9093,10.8,47700,High school diploma or equivalent,None,2025,33.2916145325,31.2891120911,10700,False
+Software quality assurance analysts and testers,15-1253,5.7,104300,Bachelor's degree,None,2025,97.4968719482,95.6195220947,10700,True
+Photographers,27-4021,-0.7,44660,High school diploma or equivalent,None,2025,56.5707130432,54.192741394,10700,False
+"First-line supervisors of entertainment and recreation workers, except gambling services",39-1014,5.3,48560,High school diploma or equivalent,Less than 5 years,2025,53.2540664673,57.50938797,10600,False
+First-line supervisors of police and detectives,33-1012,3.3,106040,High school diploma or equivalent,Less than 5 years,2025,20.0250320435,25.2816028595,10600,False
+Loan interviewers and clerks,43-4131,-2.4,50020,High school diploma or equivalent,None,2025,85.2315368652,82.2277832031,10500,False
+"Medical scientists, except epidemiologists",19-1042,12.6,103410,Doctoral or professional degree,None,2025,87.9849777222,86.4831008911,10500,False
+"Special education teachers, secondary school",25-2058,-0.2,74260,Bachelor's degree,None,2025,66.9587020874,68.085105896,10400,False
+Agricultural equipment operators,45-2091,8.6,41730,No formal educational credential,None,2025,4.63078832626,6.13266563416,10100,False
+Fundraisers,13-1131,5.5,72550,Bachelor's degree,None,2025,72.0901107788,75.8448028564,10000,True
+Occupational therapists,29-1122,14.8,100330,Master's degree,None,2025,53.8172721863,54.5682106018,10000,False
+Water and wastewater treatment plant and system operators,51-8031,-5.7,60020,High school diploma or equivalent,None,2025,32.2903633118,31.7897377014,10000,False
+Sheet metal workers,47-2211,2.5,61800,High school diploma or equivalent,None,2025,23.9048805237,20.0250320435,9800,False
+Sewing machine operators,51-6031,-15.1,36670,No formal educational credential,None,2025,27.4092617035,22.7784729004,9800,False
+Computer network architects,15-1241,7.7,134050,Bachelor's degree,5 years or more,2025,74.4680862427,69.4618301392,9600,False
+"Physicians, all other",29-1229,3.4,265930,Doctoral or professional degree,None,2025,61.138923645,61.5143928528,9400,False
+Biological technicians,19-4021,7.4,57510,Bachelor's degree,None,2025,75.9699630737,69.7121429443,9400,False
+Tax preparers,13-2082,4.7,54920,High school diploma or equivalent,None,2025,92.9912414551,87.8598251343,9400,False
+"Financial specialists, all other",13-2099,4.1,81100,Bachelor's degree,None,2025,93.8673324585,91.1138916016,9400,True
+Natural sciences managers,11-9121,8.2,167220,Bachelor's degree,5 years or more,2025,84.8560714722,82.7284088135,9200,False
+Architectural and civil drafters,17-3011,5.2,66150,Associate's degree,None,2025,92.1151428223,81.7271575928,9100,False
+"Paper goods machine setters, operators, and tenders",51-9196,-3.6,50270,High school diploma or equivalent,None,2025,25.7822284698,23.7797241211,9000,False
+"Compensation, benefits, and job analysis specialists",13-1141,6,78210,Bachelor's degree,Less than 5 years,2025,93.2415542603,92.4906158447,9000,False
+Cargo and freight agents,43-5011,6.2,52260,High school diploma or equivalent,None,2025,86.6082611084,86.2327880859,9000,False
+Computer network support specialists,15-1231,1.2,76220,Associate's degree,None,2025,86.4831008911,86.7334136963,9000,False
+Public safety telecommunicators,43-5031,3.7,53040,High school diploma or equivalent,None,2025,51.4393005371,53.6921157837,9000,False
+"Engineers, all other",17-2199,3.7,122930,Bachelor's degree,None,2025,80.9762191772,75.7196502686,8800,True
+Respiratory therapists,29-1126,8.5,82280,Associate's degree,None,2025,36.4205245972,36.170211792,8600,False
+"Nursing instructors and teachers, postsecondary",25-1072,17.1,80250,Doctoral or professional degree,Less than 5 years,2025,57.3216514587,62.4530677795,8500,False
+Security and fire alarm systems installers,49-2098,6.8,60070,High school diploma or equivalent,None,2025,38.5481834412,36.0450553894,8500,False
+Web and digital interface designers,15-1255,6,104000,Bachelor's degree,None,2025,94.9937438965,92.7409286499,8300,True
+Medical equipment repairers,49-9062,12.6,61660,Associate's degree,None,2025,51.1889877319,46.0575714111,8200,False
+Rehabilitation counselors,21-1015,2.2,46850,Master's degree,None,2025,51.8147697449,56.946182251,8200,False
+Occupational therapy assistants,31-2011,21.5,72300,Associate's degree,None,2025,42.0525665283,46.1827278137,8100,False
+Electrical and electronic engineering technologists and technicians,17-3023,2.4,78190,Associate's degree,None,2025,67.4593276978,63.5794754028,8100,False
+Telecommunications line installers and repairers,49-9052,-3.4,74330,High school diploma or equivalent,None,2025,20.9011268616,20.9011268616,8000,False
+"Art, drama, and music teachers, postsecondary",25-1121,2.2,78620,Master's degree,None,2025,72.9662094116,79.224029541,8000,False
+"Career/technical education teachers, postsecondary",25-1194,-0.3,63820,Bachelor's degree,Less than 5 years,2025,56.1952438354,63.4543190002,8000,False
+Probation officers and correctional treatment specialists,21-1092,3,66270,Bachelor's degree,None,2025,54.192741394,62.5782241821,7900,False
+"Human resources assistants, except payroll and timekeeping",43-4161,-6.2,50610,Associate's degree,None,2025,92.6157684326,95.4943695068,7900,False
+Tree trimmers and pruners,37-3013,4.2,50960,High school diploma or equivalent,None,2025,0.500625789165,1.50187730789,7900,False
+Editors,27-3041,-1.1,77920,Bachelor's degree,Less than 5 years,2025,97.371711731,98.873588562,7900,False
+"Mixing and blending machine setters, operators, and tenders",51-9023,-6.1,48990,High school diploma or equivalent,None,2025,19.148935318,19.0237789154,7900,False
+Real estate brokers,41-9021,0.8,73220,High school diploma or equivalent,Less than 5 years,2025,79.3491897583,78.7234039307,7800,False
+Advertising sales agents,41-3011,-7.2,64820,High school diploma or equivalent,None,2025,69.0863571167,68.8360443115,7800,False
+Detectives and criminal investigators,33-3021,0.2,93790,High school diploma or equivalent,Less than 5 years,2025,56.6958694458,53.8172721863,7800,False
+Interior designers,27-1025,2.7,67190,Bachelor's degree,None,2025,91.2390518188,88.4856033325,7700,False
+Data entry keyers,43-9021,-25.5,41340,High school diploma or equivalent,None,2025,66.0826034546,60.3254051208,7700,False
+Slaughterers and meat packers,51-3023,2,40130,No formal educational credential,None,2025,0.250312894583,2.00250315666,7700,False
+"Business teachers, postsecondary",25-1011,5.9,99080,Doctoral or professional degree,None,2025,84.4805984497,88.1101379395,7600,False
+Chemical technicians,19-4031,4.9,60390,Associate's degree,None,2025,59.1989974976,56.4455566406,7600,False
+Operations research analysts,15-2031,11.9,88940,Bachelor's degree,None,2025,99.7496871948,99.4993743896,7500,True
+"Food processing workers, all other",51-3099,5.5,39680,No formal educational credential,None,2025,,,7400,False
+"Environmental scientists and specialists, including health",19-2041,6.1,82220,Bachelor's degree,None,2025,85.4818496704,81.6020050049,7300,True
+"Postal service mail sorters, processors, and processing machine operators",43-5053,-5.3,58470,No formal educational credential,None,2025,15.5193996429,20.2753448486,7300,False
+"First-line supervisors of farming, fishing, and forestry workers",45-1011,3.8,59320,High school diploma or equivalent,Less than 5 years,2025,24.2803497314,24.0300369263,7200,False
+Orderlies,31-1132,4,38290,High school diploma or equivalent,None,2025,5.38172721863,13.1414270401,7200,False
+Surgical technologists,29-2055,5,64650,Postsecondary nondegree award,None,2025,31.0387992859,31.1639556885,7100,False
+Community health workers,21-1094,12.7,51850,High school diploma or equivalent,None,2025,36.170211792,39.5494384766,7000,False
+Marriage and family therapists,21-1013,13.5,66940,Master's degree,None,2025,61.702129364,65.456817627,6900,False
+Cabinetmakers and bench carpenters,51-7011,-2.9,46680,High school diploma or equivalent,None,2025,18.0225276947,17.1464328766,6900,False
+Surveying and mapping technicians,17-3031,5.8,54240,High school diploma or equivalent,None,2025,65.0813522339,55.5694618225,6900,False
+Health education specialists,21-1091,5.6,64070,Bachelor's degree,None,2025,67.3341674805,69.8372955322,6900,False
+Concierges,39-6012,2.6,38950,High school diploma or equivalent,None,2025,68.2102661133,72.8410491943,6900,False
+Barbers,39-5011,3.3,38210,Postsecondary nondegree award,None,2025,50.8135185242,55.9449310303,6900,False
+"Architects, except landscape and naval",17-1011,4.3,99280,Bachelor's degree,None,2025,84.605758667,77.9724655151,6900,True
+"Motor vehicle operators, all other",53-3099,2.8,37180,No formal educational credential,None,2025,,,6900,False
+First-line supervisors of security workers,33-1091,3.7,55940,High school diploma or equivalent,Less than 5 years,2025,,,6800,False
+Insurance underwriters,13-2053,-3.8,81370,Bachelor's degree,None,2025,95.4943695068,94.9937438965,6800,False
+Drywall and ceiling tile installers,47-2081,2.5,58930,No formal educational credential,None,2025,14.7684602737,14.392991066,6600,False
+First-line supervisors of firefighting and prevention workers,33-1021,3.7,93530,Postsecondary nondegree award,Less than 5 years,2025,20.4005012512,21.2765960693,6600,False
+Audio and video technicians,27-4011,3.9,58100,Postsecondary nondegree award,None,2025,56.0700874329,53.4418029785,6600,False
+Industrial engineering technologists and technicians,17-3026,3.1,66120,Associate's degree,None,2025,76.595741272,71.0888595581,6600,False
+Animal trainers,39-2011,4.2,39990,High school diploma or equivalent,None,2025,24.7809753418,29.7872333527,6500,False
+Purchasing managers,11-3061,4,148080,Bachelor's degree,5 years or more,2025,67.5844802856,68.4605789185,6400,False
+Physical therapist aides,31-2022,4,35240,High school diploma or equivalent,None,2025,23.7797241211,30.5381717682,6400,False
+"Career/technical education teachers, secondary school",25-2032,-0.4,66270,Bachelor's degree,Less than 5 years,2025,46.8085098267,49.8122634888,6400,False
+Order clerks,43-4151,-17.5,46170,"Some college, no degree",None,2025,65.8322906494,64.4555664062,6300,False
+Actors,27-2011,0,,"Some college, no degree",None,2025,70.0876083374,74.2177734375,6300,False
+Medical transcriptionists,31-9094,-4.4,40410,Postsecondary nondegree award,None,2025,88.7359161377,90.362953186,6200,False
+Public relations managers,11-2032,5.7,146910,Bachelor's degree,5 years or more,2025,79.1614532471,83.0412979126,6100,False
+"Computer, automated teller, and office machine repairers",49-2011,-3,47810,"Some college, no degree",None,2025,46.5581970215,45.181476593,6100,False
+Civil engineering technologists and technicians,17-3022,3.2,64950,Associate's degree,None,2025,91.1138916016,81.4768447876,6100,False
+Helpers--electricians,47-3013,0.6,42670,High school diploma or equivalent,None,2025,19.5244064331,18.0225276947,6100,False
+Interpreters and translators,27-3091,2,60170,Bachelor's degree,None,2025,72.2152709961,76.0951156616,6000,False
+Diagnostic medical sonographers,29-2032,13.9,96590,Associate's degree,None,2025,41.551940918,41.3016281128,6000,False
+"Special education teachers, middle school",25-2057,-0.4,66810,Bachelor's degree,None,2025,77.2215270996,79.4743423462,6000,False
+Travel agents,41-3041,0.2,50160,High school diploma or equivalent,None,2025,71.0888595581,73.7171478271,5900,False
+Structural iron and steel workers,47-2221,3.1,62780,High school diploma or equivalent,None,2025,0.876095116138,0.375469326973,5900,False
+Chemists,19-2031,6.4,91240,Bachelor's degree,None,2025,74.2177734375,69.211517334,5900,False
+"Graders and sorters, agricultural products",45-2041,-3.4,35730,No formal educational credential,None,2025,9.26157665253,17.3967456818,5800,False
+"Social workers, all other",21-1029,2.3,71900,Bachelor's degree,None,2025,,,5800,False
+Telemarketers,41-9041,-21.4,35450,No formal educational credential,None,2025,68.4605789185,87.3591995239,5800,False
+Dietitians and nutritionists,29-1031,7.7,76400,Bachelor's degree,None,2025,71.3391723633,73.5919876099,5700,False
+"Opticians, dispensing",29-2081,4.2,47260,High school diploma or equivalent,None,2025,51.6896133423,52.5657081604,5600,False
+File clerks,43-4071,-15.8,43600,High school diploma or equivalent,None,2025,82.2277832031,77.5969924927,5600,False
+Lodging managers,11-9081,3.8,69250,High school diploma or equivalent,Less than 5 years,2025,43.1789741516,43.9299125671,5500,False
+Funeral attendants,39-4021,2.6,35680,High school diploma or equivalent,None,2025,38.6733398438,42.8035049438,5400,False
+"Cutting and slicing machine setters, operators, and tenders",51-9032,-0.9,46570,High school diploma or equivalent,None,2025,19.7747192383,19.5244064331,5400,False
+"Engineering technologists and technicians, except drafters, all other",17-3029,2.8,78350,Associate's degree,None,2025,62.3904876709,56.1326675415,5400,False
+"Extruding and drawing machine setters, operators, and tenders, metal and plastic",51-4021,0.7,47720,High school diploma or equivalent,None,2025,9.13642024994,8.510638237,5400,False
+Web developers,15-1254,3.8,92650,Bachelor's degree,None,2025,95.744682312,92.1151428223,5300,True
+"Title examiners, abstractors, and searchers",23-2093,2.1,58650,High school diploma or equivalent,None,2025,94.1176452637,95.2440567017,5300,False
+"Woodworking machine setters, operators, and tenders, except sawing",51-7042,-2.5,43380,High school diploma or equivalent,None,2025,17.1464328766,16.2703380585,5300,False
+"Environmental science and protection technicians, including health",19-4042,6.9,55090,Associate's degree,None,2025,51.3141441345,46.9336662292,5300,False
+"Education teachers, postsecondary",25-1081,2.5,75350,Doctoral or professional degree,Less than 5 years,2025,80.1001281738,88.6107635498,5300,False
+Postal service clerks,43-5051,-0.3,62130,No formal educational credential,None,2025,39.1739692688,40.5506896973,5300,False
+Commercial pilots,53-2012,5.2,123220,Postsecondary nondegree award,None,2025,30.287858963,19.2740917206,5200,False
+"Extruding, forming, pressing, and compacting machine setters, operators, and tenders",51-9041,1.5,45760,High school diploma or equivalent,None,2025,15.6445560455,14.8936166763,5200,False
+"Separating, filtering, clarifying, precipitating, and still machine setters, operators, and tenders",51-9012,-5.7,51610,High school diploma or equivalent,None,2025,18.1476840973,13.6420526505,5200,False
+Floral designers,27-1023,-5.6,37360,High school diploma or equivalent,None,2025,65.3316650391,67.9599533081,5200,False
+Property appraisers and assessors,13-2020,3.5,67960,Bachelor's degree,None,,,,5200,False
+"Education and childcare administrators, preschool and daycare",11-9031,-3.1,59300,Bachelor's degree,Less than 5 years,2025,67.7096405029,68.9612045288,5200,False
+"Entertainment and recreation managers, except gambling",11-9072,6,79520,Bachelor's degree,Less than 5 years,2025,73.466835022,71.7146453857,5100,False
+Pharmacy aides,31-9095,-0.7,37680,High school diploma or equivalent,None,2025,49.0613250732,48.6858558655,5100,False
+"Molders, shapers, and casters, except metal and plastic",51-9195,5.8,46170,High school diploma or equivalent,None,2025,27.5344181061,25.1564464569,5100,False
+"Cooks, private household",35-2013,5.1,47940,Postsecondary nondegree award,Less than 5 years,2025,47.309135437,48.8110122681,5000,False
+Social science research assistants,19-4061,5,61990,Bachelor's degree,None,2025,93.3667068481,90.2378005981,4900,True
+"Electronics engineers, except computer",17-2072,3.7,130220,Bachelor's degree,None,2025,75.8448028564,71.9649581909,4900,False
+Psychiatric aides,31-1133,1.9,44910,High school diploma or equivalent,None,2025,22.7784729004,31.6645812988,4900,False
+Financial risk specialists,13-2054,7.4,117330,Bachelor's degree,None,2025,98.4981231689,96.6207733154,4800,True
+Structural metal fabricators and fitters,51-2041,-6.2,51330,High school diploma or equivalent,None,2025,23.2790985107,23.1539421082,4800,False
+"Door-to-door sales workers, news and street vendors, and related workers",41-9091,-10.4,41380,No formal educational credential,None,2025,77.4718399048,91.6145172119,4800,False
+Labor relations specialists,13-1075,2.1,95420,Bachelor's degree,Less than 5 years,2025,75.7196502686,78.8485641479,4800,False
+"Weighers, measurers, checkers, and samplers, recordkeeping",43-5111,-4.8,46380,High school diploma or equivalent,None,2025,49.9374198914,47.93491745,4700,False
+"Biological science teachers, postsecondary",25-1042,7.3,84620,Doctoral or professional degree,None,2025,82.6032562256,91.7396774292,4700,False
+"Legal support workers, all other",23-2099,-0.3,72110,Associate's degree,None,2025,,,4700,False
+"Electrical and electronics repairers, commercial and industrial equipment",49-2094,0.3,74090,Postsecondary nondegree award,None,2025,40.1752204895,34.5431785583,4700,False
+"Mail clerks and mail machine operators, except postal service",43-9051,-7.2,39280,High school diploma or equivalent,None,2025,36.5456809998,35.6695861816,4700,False
+"Grinding, lapping, polishing, and buffing machine tool setters, operators, and tenders, metal and plastic",51-4033,-10.8,46550,High school diploma or equivalent,None,2025,19.6495628357,16.5206508636,4500,False
+"Sawing machine setters, operators, and tenders, wood",51-7041,-1,42770,High school diploma or equivalent,None,2025,12.7659578323,12.0150184631,4500,False
+"English language and literature teachers, postsecondary",25-1123,0,78760,Doctoral or professional degree,None,2025,95.9949951172,99.2490615845,4500,False
+"Entertainers and performers, sports and related workers, all other",27-2099,4.7,,No formal educational credential,None,2025,,,4500,False
+Transportation security screeners,33-9093,-4.2,66770,High school diploma or equivalent,None,2025,24.9061317444,25.5319156647,4500,False
+Financial examiners,13-2061,9.3,94160,Bachelor's degree,None,2025,84.9812240601,82.4780960083,4500,True
+"Maintenance workers, machinery",49-9043,-1.9,60850,High school diploma or equivalent,None,2025,29.6620769501,25.9073848724,4400,False
+"Helpers--pipelayers, plumbers, pipefitters, and steamfitters",47-3015,2.4,42360,High school diploma or equivalent,None,2025,10.8886108398,12.5156450272,4400,False
+"Tax examiners and collectors, and revenue agents",13-2081,-1,62370,Bachelor's degree,None,2025,86.2327880859,82.3529434204,4400,False
+Computer programmers,15-1251,-7.3,100390,Bachelor's degree,None,2025,99.2490615845,98.7484359741,4400,False
+"Biological scientists, all other",19-1029,4.7,98920,Bachelor's degree,None,2025,87.8598251343,84.9812240601,4300,True
+"Counselors, all other",21-1019,5.9,50860,Master's degree,None,2025,,,4300,False
+Passenger attendants,53-6061,6,37720,High school diploma or equivalent,None,2025,26.9086360931,33.2916145325,4300,False
+"Umpires, referees, and other sports officials",27-2023,5.2,40710,High school diploma or equivalent,None,2025,47.6846046448,41.8022537231,4300,False
+Tool and die makers,51-4111,-9.2,64050,Postsecondary nondegree award,None,2025,52.8160209656,50.8135185242,4300,False
+Paramedics,29-2043,5.7,60600,Postsecondary nondegree award,Less than 5 years,2025,12.0775966644,13.9549436569,4300,False
+Hazardous materials removal workers,47-4041,1.5,49450,High school diploma or equivalent,None,2025,30.7884864807,30.6633300781,4300,False
+"Dentists, general",29-1021,5.7,170950,Doctoral or professional degree,None,2025,23.5294113159,28.160200119,4200,False
+Dietetic technicians,29-2051,2.7,37640,Associate's degree,None,2025,49.3116378784,49.9374198914,4200,False
+Music directors and composers,27-2041,1.2,73710,Bachelor's degree,Less than 5 years,2025,68.9612045288,70.3379211426,4200,False
+Special effects artists and animators,27-1014,-0.3,102030,Bachelor's degree,None,2025,80.4755935669,78.4730911255,4200,False
+Solar photovoltaic installers,47-2231,36.5,53140,High school diploma or equivalent,None,2025,33.7922401428,30.0375461578,4200,False
+Training and development managers,11-3131,6.4,133000,Bachelor's degree,5 years or more,2025,71.5894851685,72.9662094116,4100,False
+"Roustabouts, oil and gas",47-5071,3.6,46960,No formal educational credential,None,2025,4.2553191185,2.62828540802,4100,False
+Brickmasons and blockmasons,47-2021,1.1,62120,High school diploma or equivalent,None,2025,8.510638237,7.1339173317,4100,False
+Clinical and counseling psychologists,19-3033,11.7,100580,Doctoral or professional degree,None,2025,72.4030075073,76.533164978,4100,False
+Computer hardware engineers,17-2061,9.1,161740,Bachelor's degree,None,2025,97.9974975586,97.9974975586,4100,True
+Aircraft service attendants,53-6032,5.6,40450,High school diploma or equivalent,None,2025,,,4000,False
+"Locker room, coatroom, and dressing room attendants",39-3093,6.4,36300,High school diploma or equivalent,None,2025,45.4317893982,54.4430541992,4000,False
+Machine feeders and offbearers,53-7063,-13.1,41220,No formal educational credential,None,2025,15.8948688507,19.7747192383,4000,False
+"Education administrators, all other",11-9039,1.6,95200,Bachelor's degree,Less than 5 years,2025,59.9499359131,62.9536933899,3900,False
+Gambling change persons and booth cashiers,41-2012,-1.9,36220,No formal educational credential,None,2025,39.5494384766,38.6733398438,3900,False
+"Engineering teachers, postsecondary",25-1032,7.8,109270,Doctoral or professional degree,None,2025,90.362953186,91.9899902344,3900,False
+Glaziers,47-2121,1.9,57080,High school diploma or equivalent,None,2025,18.5231533051,17.8973712921,3900,False
+"Mathematical science teachers, postsecondary",25-1022,1.7,79940,Doctoral or professional degree,None,2025,91.6145172119,91.489364624,3900,False
+Database architects,15-1243,9.4,139500,Bachelor's degree,Less than 5 years,2025,95.2440567017,93.4918670654,3900,False
+Baggage porters and bellhops,39-6011,-3,37080,High school diploma or equivalent,None,2025,4.88110160828,10.1376724243,3800,False
+"Service unit operators, oil and gas",47-5013,1.1,58160,No formal educational credential,Less than 5 years,2025,9.5118894577,9.01126384735,3800,False
+Occupational health and safety technicians,19-5012,19.4,61560,High school diploma or equivalent,None,2025,58.1977462769,55.1939926147,3800,False
+"Adult basic education, adult secondary education, and english as a second language instructors",25-3011,-13.9,61540,Bachelor's degree,None,2025,79.7246551514,80.1001281738,3800,False
+Forest and conservation technicians,19-4071,-2.1,54560,Associate's degree,None,2025,31.9774723053,27.1589488983,3800,False
+Aerospace engineers,17-2011,8.3,134960,Bachelor's degree,None,2025,97.8723373413,94.8685836792,3800,True
+"Coin, vending, and amusement machine servicers and repairers",49-9091,-3.4,47450,High school diploma or equivalent,None,2025,38.4230270386,34.2928657532,3800,False
+Sales engineers,41-9031,2.8,124900,Bachelor's degree,None,2025,64.9561920166,65.5819778442,3800,False
+"Captains, mates, and pilots of water vessels",53-5021,4,92460,Postsecondary nondegree award,Less than 5 years,2025,25.1564464569,15.5193996429,3800,False
+Outdoor power equipment and other small engine mechanics,49-3053,2.3,47880,High school diploma or equivalent,None,2025,30.6633300781,29.1614513397,3800,False
+Food cooking machine operators and tenders,51-3093,-0.3,41590,High school diploma or equivalent,None,2025,31.4142684937,33.5419273376,3700,False
+Farm equipment mechanics and service technicians,49-3041,10.7,56550,High school diploma or equivalent,None,2025,12.8911142349,13.0162706375,3700,False
+Procurement clerks,43-3061,-8.1,50580,High school diploma or equivalent,None,2025,96.3704605103,97.6220245361,3700,False
+"Psychology teachers, postsecondary",25-1066,4,80340,Doctoral or professional degree,None,2025,82.1026306152,88.7359161377,3700,False
+Jewelers and precious stone and metal workers,51-9071,-3.2,52540,High school diploma or equivalent,None,2025,55.6946182251,46.8085098267,3700,False
+"Tailors, dressmakers, and custom sewers",51-6052,-8.8,41640,No formal educational credential,None,2025,47.8097610474,48.0600738525,3700,False
+Fundraising managers,11-2033,5.4,125470,Bachelor's degree,5 years or more,2025,79.1614532471,83.0412979126,3700,False
+First-line supervisors of correctional officers,33-1011,-2.5,77970,High school diploma or equivalent,Less than 5 years,2025,16.8961200714,22.6533164978,3700,False
+Logging equipment operators,45-4022,-3.8,49740,High school diploma or equivalent,None,2025,7.25907373428,4.38047552109,3700,False
+"Therapists, all other",29-1129,12.6,77930,Bachelor's degree,None,2025,,,3600,False
+Dental laboratory technicians,51-9081,-5.9,49610,High school diploma or equivalent,None,2025,59.6996231079,53.3166465759,3600,False
+Sailors and marine oilers,53-5011,3.2,51520,No formal educational credential,None,2025,6.00750923157,2.12765955925,3600,False
+"Control and valve installers and repairers, except mechanical door",49-9012,4.3,74340,High school diploma or equivalent,None,2025,40.6758460999,35.4192733765,3600,False
+"Psychologists, all other",19-3039,2.3,110840,Master's degree,None,2025,76.7209014893,78.3479385376,3500,False
+Crane and tower operators,53-7021,3.8,68080,High school diploma or equivalent,Less than 5 years,2025,10.3879852295,4.50563192368,3500,False
+School psychologists,19-3034,0.8,95990,Master's degree,None,2025,72.4030075073,76.533164978,3400,False
+"News analysts, reporters, and journalists",27-3023,-5.9,62200,Bachelor's degree,None,2025,87.734664917,91.2390518188,3400,False
+Brokerage clerks,43-4011,-7.6,65750,High school diploma or equivalent,None,2025,80.2252807617,77.0963668823,3400,False
+Cardiovascular technologists and technicians,29-2031,3.7,74310,Associate's degree,None,2025,44.6808509827,44.6808509827,3400,False
+"Financial clerks, all other",43-3099,0,53830,High school diploma or equivalent,None,2025,,,3400,False
+Semiconductor processing technicians,51-9141,8.2,51430,High school diploma or equivalent,None,2025,41.0513153076,37.9224014282,3400,False
+Database administrators,15-1242,-0.1,104620,Bachelor's degree,None,2025,96.2453079224,93.9924926758,3300,False
+"Pesticide handlers, sprayers, and applicators, vegetation",37-3012,3.9,46340,High school diploma or equivalent,None,2025,29.2866077423,25.7822284698,3300,False
+Fishing and hunting workers,45-3031,-4.2,,No formal educational credential,None,2025,12.2653312683,10.0125160217,3300,False
+Tile and stone setters,47-2044,9.8,55690,No formal educational credential,None,2025,23.0287857056,21.9023780823,3300,False
+Urban and regional planners,19-3051,3.9,89320,Master's degree,None,2025,86.7334136963,85.2315368652,3200,True
+Technical writers,27-3042,0.8,90390,Bachelor's degree,Less than 5 years,2025,99.6245269775,100,3200,False
+Stationary engineers and boiler operators,51-8021,3.1,78620,High school diploma or equivalent,None,2025,32.5406761169,32.4155197144,3200,False
+Private detectives and investigators,33-9021,5.5,51220,High school diploma or equivalent,Less than 5 years,2025,72.5907363892,67.4593276978,3200,False
+"Computer science teachers, postsecondary",25-1021,4.9,96980,Doctoral or professional degree,None,2025,81.6020050049,81.3516921997,3200,False
+Millwrights,49-9044,0.9,65700,High school diploma or equivalent,None,2025,8.63579463959,9.5118894577,3200,False
+Credit analysts,13-2041,-4.3,83510,Bachelor's degree,None,2025,90.8635787964,85.3566970825,3100,False
+"Paving, surfacing, and tamping equipment operators",47-2071,-0.9,53340,High school diploma or equivalent,None,2025,6.50813531876,6.00750923157,3100,False
+"Switchboard operators, including answering service",43-2011,-26,38630,High school diploma or equivalent,None,2025,60.4505615234,67.3341674805,3100,False
+Veterinarians,29-1131,9.4,130100,Doctoral or professional degree,None,2025,43.5544433594,43.8047561646,3100,False
+"Aircraft structure, surfaces, rigging, and systems assemblers",51-2011,-5.6,65380,High school diploma or equivalent,None,2025,31.9774723053,29.2866077423,3100,False
+Surveyors,17-1022,5.8,75440,Bachelor's degree,None,2025,61.8272857666,51.4393005371,3100,False
+Mechanical engineering technologists and technicians,17-3027,1.3,74510,Associate's degree,None,2025,48.5606994629,45.3066329956,3100,False
+Film and video editors,27-4032,3.7,75420,Bachelor's degree,None,2025,94.618270874,92.8660812378,3100,True
+Railroad conductors and yardmasters,53-4031,0.9,78000,High school diploma or equivalent,None,2025,25.0312900543,23.4042549133,3000,False
+Health information technologists and medical registrars,29-9021,15.9,68020,Associate's degree,None,2025,66.8335418701,66.3329162598,3000,False
+"Insulation workers, floor, ceiling, and wall",47-2131,2.4,49120,No formal educational credential,None,2025,7.63454294205,7.75969982147,3000,False
+"Morticians, undertakers, and funeral arrangers",39-4031,3,55010,Associate's degree,None,2025,22.0275344849,28.4105129242,3000,False
+Food science technicians,19-4013,4.8,52130,Associate's degree,None,2025,60.2628288269,57.1339187622,3000,False
+Biochemists and biophysicists,19-1021,12.3,127410,Doctoral or professional degree,None,2025,88.2352905273,85.8573226929,2900,False
+Family medicine physicians,29-1215,3.3,244180,Doctoral or professional degree,None,2025,63.2040061951,65.9574432373,2900,False
+Budget analysts,13-2031,1.9,91640,Bachelor's degree,None,2025,97.7471847534,95.3692092896,2900,False
+Computer and information research scientists,15-1221,21.8,140300,Master's degree,None,2025,95.6195220947,94.4931182861,2900,True
+Mechanical drafters,17-3013,-6,71550,Associate's degree,None,2025,93.6170196533,81.9774703979,2900,False
+Septic tank servicers and sewer pipe cleaners,47-4071,7.8,49880,High school diploma or equivalent,None,2025,8.13516902924,6.88360452652,2800,False
+"Cooks, all other",35-2019,5.2,37690,No formal educational credential,None,2025,,,2800,False
+Commercial and industrial designers,27-1021,2.4,83910,Bachelor's degree,None,2025,95.8698348999,92.6157684326,2800,False
+Agricultural technicians,19-4012,5.4,49630,Associate's degree,None,2025,60.2628288269,57.1339187622,2800,False
+Forensic science technicians,19-4092,13.3,72060,Bachelor's degree,None,2025,61.9524421692,55.0688362122,2800,False
+Home appliance repairers,49-9031,1.9,50990,High school diploma or equivalent,None,2025,29.5369205475,30.1627025604,2800,False
+"Material moving workers, all other",53-7199,2.7,41800,No formal educational credential,None,2025,2.06508135796,0.813516914845,2800,False
+"Social scientists and related workers, all other",19-3099,-0.2,101110,Bachelor's degree,None,2025,93.116394043,88.861076355,2700,False
+Computer numerically controlled tool programmers,51-9162,5.9,68120,Postsecondary nondegree award,None,2025,39.7997512817,34.042552948,2700,False
+"Petroleum pump system operators, refinery operators, and gaugers",51-8093,-1.9,96710,High school diploma or equivalent,None,2025,36.6708374023,30.9136428833,2700,False
+Chiropractors,29-1011,8.7,79200,Doctoral or professional degree,None,2025,47.93491745,51.1889877319,2600,False
+Funeral home managers,11-9171,4.1,78790,Associate's degree,Less than 5 years,2025,48.1852302551,47.309135437,2600,False
+Motorboat mechanics and service technicians,49-3051,4.9,57550,High school diploma or equivalent,None,2025,28.9111385345,23.9048805237,2600,False
+First-line supervisors of gambling services workers,39-1013,3.5,63820,High school diploma or equivalent,Less than 5 years,2025,55.1939926147,55.4443054199,2600,False
+Agricultural inspectors,45-2011,2.3,49940,Bachelor's degree,None,2025,55.4443054199,50.3128929138,2500,False
+Fence erectors,47-4031,5.6,47980,No formal educational credential,None,2025,1.12640798092,1.12640798092,2500,False
+"Food and tobacco roasting, baking, and drying machine operators and tenders",51-3091,0.4,44810,No formal educational credential,None,2025,25.4067592621,26.2828540802,2500,False
+Fashion designers,27-1022,0.1,80960,Bachelor's degree,None,2025,70.8385467529,69.9624557495,2500,False
+"Building cleaning workers, all other",37-2019,2,44040,No formal educational credential,None,2025,,,2500,False
+"Camera operators, television, video, and film",27-4031,1.3,74990,Bachelor's degree,None,2025,44.8060073853,38.4230270386,2500,False
+"Plating machine setters, operators, and tenders, metal and plastic",51-4193,-9.7,43960,High school diploma or equivalent,None,2025,28.0350437164,27.9098873138,2500,False
+"Welding, soldering, and brazing machine setters, operators, and tenders",51-4122,-8.9,47920,High school diploma or equivalent,None,2025,21.5269088745,21.7772216797,2500,False
+Nurse anesthetists,29-1151,9.7,236590,Master's degree,None,2025,46.0575714111,46.6833534241,2400,False
+Athletic trainers,29-9091,12.7,62520,Master's degree,None,2025,41.1764717102,43.053817749,2400,False
+"Agents and business managers of artists, performers, and athletes",13-1011,9.7,82890,Bachelor's degree,Less than 5 years,2025,67.9599533081,70.9637069702,2400,False
+"Excavating and loading machine and dragline operators, surface mining",47-5022,1,57430,High school diploma or equivalent,Less than 5 years,2025,2.06508135796,0.813516914845,2400,False
+Miscellaneous construction and related workers,47-4090,3.9,49910,High school diploma or equivalent,None,,,,2400,False
+"Communications teachers, postsecondary",25-1122,2.1,78580,Doctoral or professional degree,None,2025,81.9774703979,90.9887390137,2400,False
+"Textile winding, twisting, and drawing out machine setters, operators, and tenders",51-6064,-10.3,38670,High school diploma or equivalent,None,2025,5.50688362122,7.88485622406,2400,False
+Transportation inspectors,53-6051,2.2,92100,High school diploma or equivalent,None,2025,46.9336662292,41.551940918,2300,False
+"Special education teachers, all other",25-2059,1.9,76580,Bachelor's degree,None,2025,25.5319156647,33.0413017273,2300,False
+New accounts clerks,43-4141,-6.5,47670,High school diploma or equivalent,None,2025,74.5932388306,74.5932388306,2300,False
+Magnetic resonance imaging technologists,29-2035,7.7,95480,Associate's degree,Less than 5 years,2025,45.5569458008,45.807258606,2300,False
+"Helpers, construction trades, all other",47-3019,-1,42670,No formal educational credential,None,2025,,,2300,False
+Power plant operators,51-8013,-5.1,102040,High school diploma or equivalent,None,2025,41.6770973206,38.9236564636,2300,False
+Print binding and finishing workers,51-5113,-17.5,42290,High school diploma or equivalent,None,2025,27.1589488983,26.4080104828,2300,False
+"Crushing, grinding, and polishing machine setters, operators, and tenders",51-9021,-1.7,48540,High school diploma or equivalent,None,2025,6.88360452652,7.38423013687,2300,False
+"Gambling service workers, all other",39-3019,4.2,36310,High school diploma or equivalent,None,2025,,,2300,False
+Environmental engineers,17-2081,6.3,107110,Bachelor's degree,None,2025,90.2378005981,85.9824752808,2300,True
+Advertising and promotions managers,11-2011,-3.7,133660,Bachelor's degree,Less than 5 years,2025,81.3516921997,80.8510665894,2300,False
+"Floor layers, except carpet, wood, and hard tiles",47-2042,9,56460,No formal educational credential,None,2025,26.2828540802,28.0350437164,2200,False
+Shampooers,39-5093,5.6,32600,No formal educational credential,None,2025,33.0413017273,39.7997512817,2200,False
+Conveyor operators and tenders,53-7011,-2.6,42420,No formal educational credential,None,2025,21.9023780823,21.5269088745,2200,False
+Set and exhibit designers,27-1027,1.4,75240,Bachelor's degree,None,2025,60.575717926,57.8222770691,2200,False
+Athletes and sports competitors,27-2021,5.5,66710,No formal educational credential,None,2025,2.50312900543,7.00876092911,2200,False
+"Fine artists, including painters, sculptors, and illustrators",27-1013,-2.9,55490,Bachelor's degree,None,2025,78.5982513428,74.8435516357,2200,False
+Audiovisual equipment installers and repairers,49-2097,4.8,52600,Postsecondary nondegree award,None,2025,40.5506896973,35.1689605713,2200,False
+Recreational vehicle service technicians,49-3092,9.7,52000,High school diploma or equivalent,None,2025,20.775970459,22.903629303,2200,False
+Ophthalmic laboratory technicians,51-9083,2.2,39460,High school diploma or equivalent,None,2025,33.1664581299,28.785982132,2200,False
+Forest and conservation workers,45-4011,-1.5,43680,High school diploma or equivalent,None,2025,17.3967456818,19.6495628357,2200,False
+"Healthcare practitioners and technical workers, all other",29-9099,5.1,65790,Postsecondary nondegree award,None,2025,46.2453079224,49.1239051819,2200,False
+"Pressers, textile, garment, and related materials",51-6021,-15.7,35060,No formal educational credential,None,2025,0.750938653946,1.00125157833,2200,False
+Mechanical door repairers,49-9011,6.4,55720,High school diploma or equivalent,None,2025,11.5143928528,11.0137672424,2100,False
+Pipelayers,47-2151,-3.1,49000,No formal educational credential,None,2025,14.6433038712,13.5168962479,2100,False
+"Designers, all other",27-1029,1.2,64950,Bachelor's degree,None,2025,,,2100,False
+Prepress technicians and workers,51-5111,-15.3,48690,Postsecondary nondegree award,None,2025,71.9649581909,64.5807266235,2100,False
+Air traffic controllers,53-2021,1.7,148080,Associate's degree,None,2025,69.9624557495,63.3291625977,2100,False
+"Office machine operators, except computer",43-9071,-14.9,40960,High school diploma or equivalent,None,2025,38.7984962463,36.2953681946,2100,False
+Engine and other machine assemblers,51-2031,-17,53710,High school diploma or equivalent,None,2025,30.0375461578,23.2790985107,2100,False
+Conservation scientists,19-1031,5.3,73010,Bachelor's degree,None,2025,50.3128929138,49.3116378784,2100,False
+Helpers--carpenters,47-3012,-1.7,43780,No formal educational credential,None,2025,11.0137672424,11.2640800476,2000,False
+Optometrists,29-1041,9.5,136570,Doctoral or professional degree,None,2025,58.0725898743,54.6933670044,2000,False
+"Special education teachers, preschool",25-2051,2.4,64830,Bachelor's degree,None,2025,,,2000,False
+Broadcast announcers and radio disc jockeys,27-3011,-7.6,47340,Bachelor's degree,None,2025,71.8397979736,79.7246551514,2000,False
+Credit counselors,13-2071,3.3,52230,Bachelor's degree,None,2025,83.2290344238,82.6032562256,2000,False
+"Personal service managers, all other",11-9179,6.2,69770,High school diploma or equivalent,Less than 5 years,2025,73.466835022,71.7146453857,2000,False
+Locomotive engineers,53-4011,0.5,81410,High school diploma or equivalent,Less than 5 years,2025,16.2703380585,9.88735961914,2000,False
+"Media and communication workers, all other",27-3099,3.9,73620,High school diploma or equivalent,None,2025,65.2065048218,66.0826034546,2000,False
+Tire builders,51-9197,0.8,57390,High school diploma or equivalent,None,2025,1.25156450272,3.12891125679,1900,False
+"Rolling machine setters, operators, and tenders, metal and plastic",51-4023,-8.3,50140,High school diploma or equivalent,None,2025,8.76095104218,8.01001262665,1900,False
+Word processors and typists,43-9022,-34.4,49280,High school diploma or equivalent,None,2025,80.8510665894,73.0913619995,1900,False
+"Healthcare diagnosing or treating practitioners, all other",29-1299,5.5,115210,Master's degree,None,2025,66.2703399658,66.7709655762,1900,False
+General internal medicine physicians,29-1216,4,256560,Doctoral or professional degree,None,2025,72.8410491943,73.466835022,1900,False
+Statisticians,15-2041,11,105650,Master's degree,None,2025,98.9987487793,98.3729629517,1900,True
+Elevator and escalator installers and repairers,47-4021,5.7,109910,High school diploma or equivalent,None,2025,34.7934913635,32.9161453247,1900,False
+"Furnace, kiln, oven, drier, and kettle operators and tenders",51-9051,2.6,48040,High school diploma or equivalent,None,2025,18.6483097076,22.5281600952,1800,False
+"Entertainment attendants and related workers, all other",39-3099,4,32640,High school diploma or equivalent,None,2025,,,1800,False
+"Grounds maintenance workers, all other",37-3019,3.7,46860,No formal educational credential,None,2025,,,1800,False
+"Philosophy and religion teachers, postsecondary",25-1126,2,80260,Doctoral or professional degree,None,2025,90.4881134033,97.1213989258,1800,False
+Court reporters and simultaneous captioners,27-3092,-0.1,72420,Postsecondary nondegree award,None,2025,68.085105896,70.713394165,1800,False
+"Insulation workers, mechanical",47-2132,5.1,58340,High school diploma or equivalent,None,2025,17.2715892792,21.4017524719,1800,False
+"Electrical and electronics repairers, powerhouse, substation, and relay",49-2095,9.7,103020,Postsecondary nondegree award,Less than 5 years,2025,42.6783485413,36.5456809998,1800,False
+"Law teachers, postsecondary",25-1112,2.6,128500,Doctoral or professional degree,Less than 5 years,2025,85.7321624756,96.1201477051,1800,False
+"Geoscientists, except hydrologists and geographers",19-2042,5.1,101920,Bachelor's degree,None,2025,80.6007537842,76.8460540771,1800,True
+"Cleaning, washing, and metal pickling equipment operators and tenders",51-9192,3.4,43530,High school diploma or equivalent,None,2025,15.7697124481,15.1439294815,1700,False
+Wellhead pumpers,53-7073,-2,69960,High school diploma or equivalent,Less than 5 years,2025,14.5181474686,20.4005012512,1700,False
+"Chemistry teachers, postsecondary",25-1052,2.3,93250,Doctoral or professional degree,None,2025,88.6107635498,93.2415542603,1700,False
+"Woodworkers, all other",51-7099,-2.3,44530,High school diploma or equivalent,None,2025,,,1700,False
+Upholsterers,51-6093,-2.3,46340,High school diploma or equivalent,None,2025,21.1514396667,17.2715892792,1700,False
+"First-line supervisors of protective service workers, all other",33-1099,1.9,76400,High school diploma or equivalent,Less than 5 years,2025,,,1700,False
+Costume attendants,39-3092,5.9,50400,High school diploma or equivalent,None,2025,55.8197746277,58.1977462769,1700,False
+Avionics technicians,49-2091,9.4,82280,Postsecondary nondegree award,None,2025,53.0663337708,51.0638313293,1700,False
+"Disc jockeys, except radio",27-2091,3.8,,High school diploma or equivalent,None,2025,,,1700,False
+Fiberglass laminators and fabricators,51-2051,4.6,46880,High school diploma or equivalent,None,2025,14.392991066,11.764705658,1700,False
+Landscape architects,17-1012,4.4,79870,Bachelor's degree,None,2025,85.6070098877,85.1063842773,1700,True
+Riggers,49-9096,3.9,62640,High school diploma or equivalent,None,2025,17.5219020844,15.7697124481,1700,False
+"Transportation workers, all other",53-6099,4,45650,High school diploma or equivalent,None,2025,,,1600,False
+Fire inspectors and investigators,33-2021,4.2,75920,Postsecondary nondegree award,5 years or more,2025,53.6921157837,48.3103866577,1600,False
+Broadcast technicians,27-4012,-3.1,59570,Associate's degree,None,2025,62.2027549744,57.9474334717,1600,False
+Bailiffs,33-3011,-1.9,56600,High school diploma or equivalent,None,2025,23.4042549133,32.0400505066,1600,False
+"Foreign language and literature teachers, postsecondary",25-1124,0.2,79350,Doctoral or professional degree,None,2025,79.8498153687,89.7371749878,1600,False
+Compensation and benefits managers,11-3111,1.1,149230,Bachelor's degree,5 years or more,2025,86.107635498,89.6120147705,1600,False
+Rail car repairers,49-3043,2.6,67530,High school diploma or equivalent,None,2025,8.26032543182,6.63329172134,1600,False
+Dancers,27-2031,2.2,,No formal educational credential,None,2025,0.625782251358,4.13016271591,1600,False
+Museum technicians and conservators,25-4013,3.6,51440,Bachelor's degree,None,2025,56.320400238,55.6946182251,1600,False
+Curators,25-4012,4.9,63420,Master's degree,None,2025,78.8485641479,76.7209014893,1600,True
+Animal control workers,33-9011,4,45660,High school diploma or equivalent,None,2025,38.1727142334,41.0513153076,1500,False
+Calibration technologists and technicians,17-3028,4.8,67820,Associate's degree,None,2025,62.3904876709,56.1326675415,1500,False
+Microbiologists,19-1022,6.2,87990,Bachelor's degree,None,2025,77.5969924927,75.4693374634,1500,True
+Wind turbine service technicians,49-9081,29.5,64120,Postsecondary nondegree award,None,2025,28.4105129242,24.405506134,1500,False
+"History teachers, postsecondary",25-1125,0,83820,Doctoral or professional degree,None,2025,89.4868621826,97.2465591431,1500,False
+"Political science teachers, postsecondary",25-1065,2.5,98070,Doctoral or professional degree,None,2025,89.2365493774,96.9962463379,1500,False
+Judicial law clerks,23-1012,2.8,64920,Doctoral or professional degree,None,2025,94.4931182861,97.4968719482,1500,False
+Furniture finishers,51-7021,-3.5,44540,High school diploma or equivalent,None,2025,27.9098873138,25.4067592621,1500,False
+Plasterers and stucco masons,47-2161,2.8,57660,No formal educational credential,None,2025,7.50938653946,8.63579463959,1500,False
+Airfield operations specialists,53-2022,7.8,56850,High school diploma or equivalent,None,2025,59.073841095,54.818523407,1500,False
+Actuaries,15-2011,9.2,130000,Bachelor's degree,None,2025,96.4956207275,92.2403030396,1500,True
+Gambling and sports book writers and runners,39-3012,1.8,34980,High school diploma or equivalent,None,2025,57.4468078613,55.8197746277,1400,False
+"Ambulance drivers and attendants, except emergency medical technicians",53-3011,-1.3,35450,High school diploma or equivalent,None,2025,14.0175218582,18.1476840973,1400,False
+Exercise physiologists,29-1128,12.8,59460,Bachelor's degree,None,2025,46.4330406189,51.5644569397,1400,False
+Continuous mining machine operators,47-5041,3.2,61810,No formal educational credential,None,2025,5.6320400238,4.00500631332,1400,False
+Motorcycle mechanics,49-3052,2.1,48580,Postsecondary nondegree award,None,2025,25.9073848724,31.5394248962,1400,False
+"Electric motor, power tool, and related repairers",49-2092,4.4,56210,High school diploma or equivalent,Less than 5 years,2025,29.0362949371,24.2803497314,1400,False
+"Earth drillers, except oil and gas",47-5023,3.6,60190,High school diploma or equivalent,Less than 5 years,2025,21.6520652771,16.0200252533,1400,False
+Recreational therapists,29-1125,4.8,61960,Bachelor's degree,None,2025,47.4342918396,51.6896133423,1400,False
+Electro-mechanical and mechatronics technologists and technicians,17-3024,2.6,73900,Associate's degree,None,2025,39.2991256714,34.4180221558,1400,False
+"Meter readers, utilities",43-5041,-10.5,48150,High school diploma or equivalent,None,2025,22.1526908875,17.021276474,1400,False
+Gas plant operators,51-8092,-6,87820,High school diploma or equivalent,None,2025,33.6670837402,28.9111385345,1400,False
+Electrical and electronics drafters,17-3012,-3.4,76870,Associate's degree,None,2025,96.1201477051,93.7421798706,1400,False
+Soil and plant scientists,19-1013,6.7,78850,Bachelor's degree,None,2025,82.4780960083,80.2252807617,1400,True
+Zoologists and wildlife biologists,19-1023,3.6,76780,Bachelor's degree,None,2025,57.1964950562,58.3229026794,1400,False
+"Physical scientists, all other",19-2099,2.1,122570,Bachelor's degree,None,2025,96.6207733154,93.3667068481,1400,False
+Surgical assistants,29-9093,6.1,66800,Postsecondary nondegree award,None,2025,46.2453079224,49.1239051819,1400,False
+"Lathe and turning machine tool setters, operators, and tenders, metal and plastic",51-4034,-11.3,50620,High school diploma or equivalent,None,2025,21.2765960693,20.5256576538,1400,False
+Metal-refining furnace operators and tenders,51-4051,-2.9,54430,High school diploma or equivalent,None,2025,9.76220321655,5.50688362122,1400,False
+"Textile knitting and weaving machine setters, operators, and tenders",51-6063,-13.7,39530,High school diploma or equivalent,None,2025,6.63329172134,12.8911142349,1300,False
+"Social sciences teachers, postsecondary, all other",25-1069,1.6,72990,Doctoral or professional degree,None,2025,,,1300,False
+"Metal workers and plastic workers, all other",51-4199,-7.1,45950,High school diploma or equivalent,None,2025,,,1300,False
+"Agricultural workers, all other",45-2099,3.8,39850,No formal educational credential,None,2025,,,1300,False
+Physicists,19-2012,7.2,172250,Doctoral or professional degree,None,2025,94.242805481,91.3642044067,1300,False
+Chemical plant and system operators,51-8091,-5.2,78120,High school diploma or equivalent,None,2025,32.6658325195,31.0387992859,1300,False
+"Tank car, truck, and ship loaders",53-7121,2.8,58870,No formal educational credential,None,2025,5.25657081604,3.75469326973,1300,False
+Materials engineers,17-2131,7.5,112860,Bachelor's degree,None,2025,89.7371749878,86.6082611084,1300,True
+Automotive glass installers and repairers,49-3022,5.7,47630,High school diploma or equivalent,None,2025,19.2740917206,13.767209053,1300,False
+Adhesive bonding machine operators and tenders,51-9191,1.3,46460,High school diploma or equivalent,None,2025,7.00876092911,8.13516902924,1300,False
+Medical appliance technicians,51-9082,3.5,48030,High school diploma or equivalent,None,2025,35.1689605713,35.2941169739,1300,False
+Rail-track laying and maintenance equipment operators,47-4061,1.5,70070,High school diploma or equivalent,None,2025,7.88485622406,4.88110160828,1200,False
+Bicycle repairers,49-3091,-5.7,42780,High school diploma or equivalent,None,2025,31.1639556885,33.6670837402,1200,False
+"Coil winders, tapers, and finishers",51-2021,-4,48220,High school diploma or equivalent,None,2025,22.6533164978,25.0312900543,1200,False
+Gambling cage workers,43-3041,-3.1,37580,High school diploma or equivalent,None,2025,53.9424285889,56.320400238,1200,False
+Locksmiths and safe repairers,49-9094,-11.7,51320,High school diploma or equivalent,None,2025,40.8010025024,33.4167709351,1200,False
+Bioengineers and biomedical engineers,17-2031,7.6,109370,Bachelor's degree,None,2025,87.3591995239,80.9762191772,1200,True
+"Health and safety engineers, except mining safety engineers and inspectors",17-2111,5.4,115160,Bachelor's degree,None,2025,86.3579483032,80.6007537842,1200,True
+"Plant and system operators, all other",51-8099,2.3,62470,High school diploma or equivalent,None,2025,25.2816028595,22.0275344849,1200,False
+"Extruding and forming machine setters, operators, and tenders, synthetic and glass fibers",51-6091,-3.3,46350,High school diploma or equivalent,None,2025,11.3892364502,14.6433038712,1100,False
+Gambling surveillance officers and gambling investigators,33-9031,-1.8,43370,High school diploma or equivalent,Less than 5 years,2025,60.0750923157,56.8210258484,1100,False
+Economists,19-3011,4.7,124720,Master's degree,None,2025,98.2478103638,97.371711731,1100,True
+"Heat treating equipment setters, operators, and tenders, metal and plastic",51-4191,-9.5,48750,High school diploma or equivalent,None,2025,11.138923645,10.5131416321,1100,False
+Environmental engineering technologists and technicians,17-3025,3.1,59920,Associate's degree,None,2025,56.4455566406,52.9411773682,1100,False
+Chemical engineers,17-2041,4.7,125040,Bachelor's degree,None,2025,97.1213989258,92.9912414551,1100,True
+Aerospace engineering and operations technologists and technicians,17-3021,11.9,82890,Associate's degree,None,2025,67.8347930908,65.0813522339,1100,False
+"Social work teachers, postsecondary",25-1113,2.6,77570,Doctoral or professional degree,None,2025,76.8460540771,84.7309112549,1100,False
+"Physics teachers, postsecondary",25-1054,2.4,100310,Doctoral or professional degree,None,2025,82.7284088135,87.734664917,1100,False
+Proofreaders and copy markers,43-9081,-0.9,51120,Bachelor's degree,None,2025,99.8748397827,99.7496871948,1100,False
+"Artists and related workers, all other",27-1019,2,71240,No formal educational credential,None,2025,,,1100,False
+Archivists,25-4011,3.4,64550,Master's degree,None,2025,89.1113891602,90.4881134033,1100,False
+"Helpers--brickmasons, blockmasons, stonemasons, and tile and marble setters",47-3011,-11.7,47550,No formal educational credential,None,2025,1.3767209053,0.500625789165,1100,False
+"Criminal justice and law enforcement teachers, postsecondary",25-1111,1.5,76590,Doctoral or professional degree,None,2025,91.489364624,97.8723373413,1100,False
+Anesthesiologists,29-1211,3.6,391490,Doctoral or professional degree,None,2025,43.053817749,43.5544433594,1100,False
+"Rotary drill operators, oil and gas",47-5012,0.8,67890,No formal educational credential,Less than 5 years,2025,14.1426782608,16.3954944611,1100,False
+Emergency management directors,11-9161,3.9,93330,Bachelor's degree,5 years or more,2025,58.9486846924,60.4505615234,1100,False
+Reinforcing iron and rebar workers,47-2171,-5.3,58970,High school diploma or equivalent,None,2025,1.50187730789,1.75219023228,1000,False
+"Economics teachers, postsecondary",25-1063,2.4,123920,Doctoral or professional degree,None,2025,87.6095123291,89.987487793,1000,False
+Food scientists and technologists,19-1012,6.2,88720,Bachelor's degree,None,2025,69.3366699219,67.0838546753,1000,False
+Sound engineering technicians,27-4014,-3.1,73130,Postsecondary nondegree award,None,2025,57.8222770691,59.8247795105,1000,False
+"Area, ethnic, and cultural studies teachers, postsecondary",25-1062,2.7,85020,Doctoral or professional degree,None,2025,92.2403030396,98.4981231689,1000,False
+"Recreation and fitness studies teachers, postsecondary",25-1193,2.2,77270,Doctoral or professional degree,None,2025,73.7171478271,78.0976257324,1000,False
+Animal breeders,45-2021,3,51130,High school diploma or equivalent,None,2025,34.4180221558,29.9123897552,1000,False
+Shoe and leather workers and repairers,51-6041,-6.5,37800,High school diploma or equivalent,None,2025,16.5206508636,20.775970459,1000,False
+"Sociology teachers, postsecondary",25-1067,2.2,84290,Doctoral or professional degree,None,2025,86.8585739136,96.4956207275,1000,False
+"Geological technicians, except hydrologic technicians",19-4043,3.6,53350,Associate's degree,None,2025,64.4555664062,60.9511871338,1000,False
+"Milling and planing machine setters, operators, and tenders, metal and plastic",51-4035,-13.2,52800,High school diploma or equivalent,None,2025,30.4130153656,29.6620769501,1000,False
+"Drafters, all other",17-3019,-7.3,63520,Associate's degree,None,2025,,,1000,False
+"Precision instrument and equipment repairers, all other",49-9069,2.5,68990,High school diploma or equivalent,None,2025,,,1000,False
+"Pediatricians, general",29-1221,1.5,210040,Doctoral or professional degree,None,2025,69.4618301392,70.0876083374,1000,False
+"Radio, cellular, and tower equipment installers and repairers",49-2021,1.2,63520,Associate's degree,None,2025,43.4292869568,38.297870636,1000,False
+"Career/technical education teachers, middle school",25-2023,-0.5,65030,Bachelor's degree,Less than 5 years,2025,54.6933670044,57.6971206665,1000,False
+Craft artists,27-1012,2,46080,No formal educational credential,None,2025,52.1902389526,52.8160209656,1000,False
+"Media and communication equipment workers, all other",27-4099,1.6,70720,High school diploma or equivalent,None,2025,,,1000,False
+"Pump operators, except wellhead pumpers",53-7072,4.3,61770,High school diploma or equivalent,None,2025,20.6508140564,18.2728404999,1000,False
+Petroleum engineers,17-2171,2,144910,Bachelor's degree,None,2025,87.1088867188,84.1051330566,1000,False
+Tapers,47-2082,-1.6,68270,No formal educational credential,None,2025,12.5156450272,14.2678346634,900,False
+Psychiatrists,29-1223,7.2,281870,Doctoral or professional degree,None,2025,62.0775985718,64.9561920166,900,False
+"Derrick operators, oil and gas",47-5011,1.6,58620,No formal educational credential,Less than 5 years,2025,1.62703382969,1.25156450272,900,False
+"Railroad brake, signal, and switch operators and locomotive firers",53-4022,0.8,68840,High school diploma or equivalent,None,2025,9.88735961914,7.50938653946,900,False
+Postmasters and mail superintendents,11-9131,-0.3,96660,High school diploma or equivalent,Less than 5 years,2025,63.829788208,64.0801010132,900,False
+"Textile cutting machine setters, operators, and tenders",51-6062,-13.6,38760,High school diploma or equivalent,None,2025,10.5131416321,10.6382980347,900,False
+"Textile, apparel, and furnishings workers, all other",51-6099,-13.4,37280,High school diploma or equivalent,None,2025,,,900,False
+Nuclear technicians,19-4051,1.1,110240,Associate's degree,None,2025,54.5682106018,49.436794281,900,False
+Aircraft cargo handling supervisors,53-1041,9.2,58170,High school diploma or equivalent,Less than 5 years,2025,24.405506134,23.5294113159,900,False
+Traffic technicians,53-6041,4,59090,High school diploma or equivalent,None,2025,62.9536933899,58.5732154846,900,False
+Subway and streetcar operators,53-4041,3.7,86380,High school diploma or equivalent,None,2025,5.88235282898,5.00625801086,900,False
+Ship engineers,53-5031,2.7,109530,Postsecondary nondegree award,Less than 5 years,2025,36.0450553894,35.5444297791,900,False
+Hearing aid specialists,29-2092,19.4,65160,High school diploma or equivalent,None,2025,50.4380493164,50.563205719,900,False
+"Credit authorizers, checkers, and clerks",43-4041,-7.4,50080,High school diploma or equivalent,None,2025,90.1126403809,94.3679580688,900,False
+Cartographers and photogrammetrists,17-1021,7.4,81390,Bachelor's degree,None,2025,82.9787216187,76.2202758789,900,True
+Emergency medicine physicians,29-1214,3.2,335550,Doctoral or professional degree,None,2025,61.138923645,61.5143928528,900,False
+Foresters,19-1032,2.2,76400,Bachelor's degree,None,2025,48.9361686707,46.3078842163,900,False
+Cooling and freezing equipment operators and tenders,51-9193,5.9,41330,High school diploma or equivalent,None,2025,26.1576976776,22.4030036926,800,False
+Anthropologists and archeologists,19-3091,6,70770,Master's degree,None,2025,83.7296600342,81.8523178101,800,True
+Acupuncturists,29-1291,8.6,76040,Master's degree,None,2025,66.2703399658,66.7709655762,800,False
+Nuclear engineers,17-2161,0.4,133970,Bachelor's degree,None,2025,90.6132659912,88.9862365723,800,False
+Farm and home management educators,25-9021,-3.2,60220,Master's degree,None,2025,58.8235282898,60.0750923157,800,False
+Epidemiologists,19-1041,18.7,87220,Master's degree,None,2025,90.9887390137,90.1126403809,800,True
+Nuclear medicine technologists,29-2033,4.4,101370,Associate's degree,None,2025,51.0638313293,50.1877365112,800,False
+Etchers and engravers,51-9194,-0.7,43310,High school diploma or equivalent,None,2025,44.5556945801,40.926158905,800,False
+Parking enforcement workers,33-3041,-1.1,46730,High school diploma or equivalent,None,2025,26.5331668854,26.032541275,800,False
+Atmospheric and space scientists,19-2021,2.6,99070,Bachelor's degree,None,2025,95.3692092896,93.116394043,800,False
+Foundry mold and coremakers,51-4071,-23,48110,High school diploma or equivalent,None,2025,2.25281596184,2.75344181061,800,False
+"Agricultural sciences teachers, postsecondary",25-1041,2.9,98700,Doctoral or professional degree,None,2025,69.5869827271,74.968711853,800,False
+Signal and track switch repairers,49-9097,1.8,92460,High school diploma or equivalent,None,2025,28.160200119,18.8986225128,800,False
+"Judges, magistrate judges, and magistrates",23-1023,2.8,153990,Doctoral or professional degree,5 years or more,2025,84.3554458618,87.1088867188,800,False
+"Atmospheric, earth, marine, and space sciences teachers, postsecondary",25-1051,2.4,103170,Doctoral or professional degree,None,2025,83.3541946411,85.7321624756,800,False
+"Architecture teachers, postsecondary",25-1031,2.6,96870,Doctoral or professional degree,None,2025,89.6120147705,92.3654556274,700,False
+Models,41-9012,-2.1,48470,No formal educational credential,None,2025,55.0688362122,60.8260307312,700,False
+"Insurance appraisers, auto damage",13-1032,-8.7,78240,Postsecondary nondegree award,None,2025,71.7146453857,68.2102661133,700,False
+"Grinding and polishing workers, hand",51-9022,-19.2,42660,No formal educational credential,None,2025,16.0200252533,15.8948688507,700,False
+Power distributors and dispatchers,51-8012,1.2,106730,High school diploma or equivalent,None,2025,66.7083892822,63.0788497925,700,False
+Embalmers,39-4011,0.7,58780,Associate's degree,None,2025,37.2966194153,37.1714630127,700,False
+Orthotists and prosthetists,29-2091,12.9,81110,Master's degree,None,2025,55.5694618225,56.5707130432,700,False
+"Painting, coating, and decorating workers",51-9123,1.3,41600,No formal educational credential,None,2025,24.1551933289,24.9061317444,700,False
+"Helpers--painters, paperhangers, plasterers, and stucco masons",47-3014,1.5,40470,No formal educational credential,None,2025,1.00125157833,1.87734663486,700,False
+Carpet installers,47-2041,-16.4,50340,No formal educational credential,None,2025,11.8898620605,11.3892364502,700,False
+Radiation therapists,29-1124,2.8,105310,Associate's degree,None,2025,37.4217758179,37.5469322205,700,False
+"Surgeons, all other",29-1249,4,414010,Doctoral or professional degree,None,2025,37.7972450256,39.2991256714,700,False
+Radiologists,29-1224,3.4,420860,Doctoral or professional degree,None,2025,61.138923645,61.5143928528,700,False
+Boilermakers,47-2011,-1.8,76410,High school diploma or equivalent,None,2025,18.8986225128,16.8961200714,700,False
+Helpers--extraction workers,47-5081,1.7,47730,High school diploma or equivalent,None,2025,7.75969982147,4.63078832626,700,False
+"Environmental science teachers, postsecondary",25-1053,2.7,94980,Doctoral or professional degree,None,2025,88.4856033325,91.8648300171,600,False
+Textile bleaching and dyeing machine operators and tenders,51-6061,-12.5,38180,High school diploma or equivalent,None,2025,26.4080104828,26.9086360931,600,False
+Materials scientists,19-2032,8.3,117790,Bachelor's degree,None,2025,90.7384262085,87.6095123291,600,True
+"Forging machine setters, operators, and tenders, metal and plastic",51-4022,-17.2,49030,High school diploma or equivalent,None,2025,28.785982132,26.658323288,600,False
+"Sewers, hand",51-6051,-12,36480,No formal educational credential,None,2025,45.6821022034,40.4255332947,600,False
+Survey researchers,19-3022,-4.8,69460,Master's degree,None,2025,88.861076355,86.107635498,600,False
+Occupational therapy aides,31-2012,3.6,39160,High school diploma or equivalent,None,2025,30.1627025604,37.2966194153,600,False
+Photographic process workers and processing machine operators,51-9151,-5.6,40610,High school diploma or equivalent,None,2025,43.8047561646,40.6758460999,600,False
+Gambling managers,11-9071,3.6,93220,High school diploma or equivalent,Less than 5 years,2025,49.6871070862,49.5619506836,600,False
+Choreographers,27-2032,3.1,55310,High school diploma or equivalent,5 years or more,2025,20.5256576538,33.1664581299,600,False
+Log graders and scalers,45-4023,-2.2,46330,High school diploma or equivalent,None,2025,39.424282074,32.5406761169,600,False
+Audiologists,29-1181,11,95780,Doctoral or professional degree,None,2025,52.3153953552,54.0675849915,600,False
+Lighting technicians,27-4015,-4.8,68060,Postsecondary nondegree award,None,2025,,,600,False
+"Extraction workers, all other",47-5099,3.4,57010,High school diploma or equivalent,None,2025,,,600,False
+Musical instrument repairers and tuners,49-9063,1.9,46420,High school diploma or equivalent,None,2025,25.6570720673,28.6608257294,600,False
+Helpers--roofers,47-3016,-0.1,44160,No formal educational credential,None,2025,1.87734663486,1.62703382969,600,False
+"Makeup artists, theatrical and performance",39-5091,6.1,97150,Postsecondary nondegree award,None,2025,52.4405517578,52.06508255,600,False
+Stonemasons,47-2022,-5.4,57390,High school diploma or equivalent,None,2025,4.75594472885,6.50813531876,500,False
+Fallers,45-4021,-9.9,52100,High school diploma or equivalent,None,2025,0.375469326973,0.125156447291,500,False
+Crematory operators,39-4012,3.1,43650,High school diploma or equivalent,None,2025,,,500,False
+Fish and game wardens,33-3031,-5.7,74060,Bachelor's degree,None,2025,29.4117641449,24.7809753418,500,False
+Correspondence clerks,43-4021,-5.6,46800,High school diploma or equivalent,None,2025,93.7421798706,93.8673324585,500,False
+Cardiologists,29-1212,4.8,496010,Doctoral or professional degree,None,2025,61.138923645,61.5143928528,500,False
+Obstetricians and gynecologists,29-1218,1.7,292910,Doctoral or professional degree,None,2025,48.3103866577,50.4380493164,500,False
+"Electrical and electronics installers and repairers, transportation equipment",49-2093,5.4,84890,Postsecondary nondegree award,None,2025,41.8022537231,40.0500640869,500,False
+Marine engineers and naval architects,17-2121,6.7,112230,Bachelor's degree,None,2025,76.9712142944,70.5882339478,500,False
+"Cutters and trimmers, hand",51-9031,-18.9,38020,No formal educational credential,None,2025,23.6545677185,27.6595745087,500,False
+"Tool grinders, filers, and sharpeners",51-4194,-6.8,50060,High school diploma or equivalent,None,2025,28.2853565216,22.27784729,500,False
+"Layout workers, metal and plastic",51-4192,-3.4,63870,High school diploma or equivalent,None,2025,44.3053817749,37.0463066101,500,False
+"Administrative law judges, adjudicators, and hearing officers",23-1021,0,117860,Doctoral or professional degree,5 years or more,2025,81.7271575928,84.2302856445,500,False
+Statistical assistants,43-9111,-1.8,50330,Bachelor's degree,None,2025,99.1239013672,95.8698348999,500,False
+"Explosives workers, ordnance handling experts, and blasters",47-5032,0,61390,High school diploma or equivalent,Less than 5 years,2025,22.27784729,17.6470584869,400,False
+"Loading and moving machine operators, underground mining",47-5044,-15.8,74500,No formal educational credential,None,2025,3.75469326973,2.25281596184,400,False
+"Rock splitters, quarry",47-5051,5.8,48740,No formal educational credential,None,2025,2.62828540802,3.37922406197,400,False
+Dermatologists,29-1213,6.8,328730,Doctoral or professional degree,None,2025,61.138923645,61.5143928528,400,False
+Hydrologic technicians,19-4044,-1.3,64790,Associate's degree,None,2025,66.4580688477,63.2040061951,400,False
+"Anthropology and archeology teachers, postsecondary",25-1061,2.6,99650,Doctoral or professional degree,None,2025,94.3679580688,98.1226501465,400,False
+Nurse midwives,29-1161,11.5,134040,Master's degree,None,2025,48.0600738525,50.0625801086,400,False
+"Electronic equipment installers and repairers, motor vehicles",49-2096,-14.5,48420,High school diploma or equivalent,None,2025,31.7897377014,30.4130153656,400,False
+"Orthopedic surgeons, except pediatric",29-1242,4,358550,Doctoral or professional degree,None,2025,37.7972450256,39.2991256714,400,False
+Commercial divers,49-9092,4.8,72990,Postsecondary nondegree award,None,2025,13.2665834427,12.7659578323,400,False
+Forest fire inspectors and prevention specialists,33-2022,13.1,56870,High school diploma or equivalent,Less than 5 years,2025,52.690864563,48.9361686707,400,False
+Political scientists,19-3094,-2,142080,Master's degree,None,2025,96.8710861206,98.9987487793,400,False
+"Life scientists, all other",19-1099,6.3,93750,Bachelor's degree,None,2025,,,400,False
+Nuclear power reactor operators,51-8011,-5.9,122890,High school diploma or equivalent,None,2025,63.9549446106,60.2002487183,400,False
+"Drilling and boring machine tool setters, operators, and tenders, metal and plastic",51-4032,-9.5,49080,High school diploma or equivalent,None,2025,33.5419273376,30.7884864807,400,False
+"Pourers and casters, metal",51-4052,-5,51810,High school diploma or equivalent,None,2025,15.2690858841,14.1426782608,400,False
+Shoe machine operators and tenders,51-6042,-6.9,35650,High school diploma or equivalent,None,2025,30.9136428833,28.5356693268,400,False
+Hydrologists,19-2043,1.5,96600,Bachelor's degree,None,2025,79.5995025635,70.8385467529,400,False
+"Arbitrators, mediators, and conciliators",23-1022,4.7,75530,Bachelor's degree,Less than 5 years,2025,75.3441772461,79.0988769531,300,False
+"Library science teachers, postsecondary",25-1082,2.7,80340,Doctoral or professional degree,None,2025,92.4906158447,95.9949951172,300,False
+"Geography teachers, postsecondary",25-1064,2.7,97590,Doctoral or professional degree,None,2025,86.9837265015,94.618270874,300,False
+Manufactured building and mobile home installers,49-9095,5.8,45990,High school diploma or equivalent,None,2025,3.50438046455,3.87984991074,300,False
+Industrial-organizational psychologists,19-3032,6.5,193950,Master's degree,None,2025,88.3604507446,88.3604507446,300,True
+Bridge and lock tenders,53-6011,-2.3,57700,High school diploma or equivalent,None,2025,19.0237789154,14.5181474686,300,False
+Transit and railroad police,33-3052,3.2,90230,High school diploma or equivalent,None,2025,16.3954944611,16.6458072662,300,False
+Motorboat operators,53-5022,4.9,47520,Postsecondary nondegree award,Less than 5 years,2025,8.88610744476,5.25657081604,300,False
+"Logging workers, all other",45-4029,-7.6,50840,High school diploma or equivalent,None,2025,,,300,False
+Floor sanders and finishers,47-2043,1.4,50440,No formal educational credential,None,2025,3.25406765938,4.75594472885,300,False
+"Underground mining machine operators, all other",47-5049,-1,70130,No formal educational credential,None,2025,3.12891125679,2.50312900543,300,False
+"Physicians, pathologists",29-1222,4.8,312400,Doctoral or professional degree,None,2025,61.138923645,61.5143928528,300,False
+"Mining and geological engineers, including mining safety engineers",17-2151,3.8,106220,Bachelor's degree,None,2025,98.1226501465,94.242805481,300,True
+Gas compressor and gas pumping station operators,53-7071,2.1,77320,High school diploma or equivalent,None,2025,28.5356693268,23.6545677185,300,False
+"Rail yard engineers, dinkey operators, and hostlers",53-4013,0.8,60600,High school diploma or equivalent,None,2025,9.63704586029,8.88610744476,300,False
+Hoist and winch operators,53-7041,0.2,56450,No formal educational credential,None,2025,8.01001262665,7.63454294205,300,False
+Desktop publishers,43-9031,-14.5,55290,Associate's degree,None,2025,72.7158966064,65.3316650391,300,False
+Motion picture projectionists,39-3021,-6.2,38270,No formal educational credential,None,2025,39.0488128662,33.7922401428,300,False
+Historians,19-3093,3,76750,Master's degree,None,2025,97.2465591431,99.3742141724,300,False
+Neurologists,29-1217,6.4,248560,Doctoral or professional degree,None,2025,61.138923645,61.5143928528,300,False
+Genetic counselors,29-9092,10.4,100040,Master's degree,None,2025,93.9924926758,94.7434310913,300,True
+Orthodontists,29-1023,6,289140,Doctoral or professional degree,None,2025,47.0588226318,47.8097610474,200,False
+Podiatrists,29-1081,2,160300,Doctoral or professional degree,None,2025,58.5732154846,59.9499359131,200,False
+Telephone operators,43-2021,-27.6,41740,High school diploma or equivalent,None,2025,63.0788497925,72.4655838013,200,False
+Animal scientists,19-1011,5.8,68940,Bachelor's degree,None,2025,85.3566970825,86.3579483032,200,True
+"Family and consumer sciences teachers, postsecondary",25-1192,2.4,75870,Doctoral or professional degree,None,2025,83.479347229,88.2352905273,200,False
+Medical dosimetrists,29-2036,5,147470,Bachelor's degree,None,2025,45.3066329956,44.8060073853,200,False
+Fabric and apparel patternmakers,51-6092,-15,62750,High school diploma or equivalent,None,2025,65.7071304321,62.2027549744,200,False
+"Model makers, metal and plastic",51-4061,-17.3,63340,High school diploma or equivalent,None,2025,34.9186477661,32.6658325195,200,False
+Sociologists,19-3041,3.8,106030,Master's degree,None,2025,91.9899902344,96.3704605103,200,True
+Paperhangers,47-2142,4.3,52140,No formal educational credential,None,2025,10.0125160217,9.38673305511,200,False
+"Ophthalmologists, except pediatric",29-1241,4.5,300080,Doctoral or professional degree,None,2025,61.138923645,61.5143928528,200,False
+Pile driver operators,47-2072,-5.7,73300,High school diploma or equivalent,None,2025,3.37922406197,1.3767209053,200,False
+"Mathematical science occupations, all other",15-2099,7.1,81490,Bachelor's degree,None,2025,98.873588562,90.7384262085,200,True
+Oral and maxillofacial surgeons,29-1022,5.6,352220,Doctoral or professional degree,None,2025,35.9198989868,37.672088623,200,False
+Dredge operators,53-7031,0.7,49640,High school diploma or equivalent,None,2025,6.25782251358,3.62953686714,100,False
+"Communications equipment operators, all other",43-2099,1,54680,High school diploma or equivalent,None,2025,63.7046318054,65.2065048218,100,False
+Mathematicians,15-2021,0.6,126710,Master's degree,None,2025,100,99.8748397827,100,False
+"Dentists, all other specialists",29-1029,1.3,224990,Doctoral or professional degree,None,2025,,,100,False
+"Refractory materials repairers, except brickmasons",49-9045,-13.7,61290,High school diploma or equivalent,None,2025,12.6408014297,12.2653312683,100,False
+Astronomers,19-2011,7.8,128820,Doctoral or professional degree,None,2025,98.7484359741,93.6170196533,100,False
+"Patternmakers, wood",51-7032,-2,49630,High school diploma or equivalent,None,2025,20.2753448486,19.8998756409,100,False
+Watch and clock repairers,49-9064,-0.3,67230,High school diploma or equivalent,None,2025,59.8247795105,51.9399261475,100,False
+Camera and photographic equipment repairers,49-9061,-15.5,52720,High school diploma or equivalent,None,2025,70.2127685547,62.327911377,100,False
+Terrazzo workers and finishers,47-2053,-13,76170,High school diploma or equivalent,None,2025,3.62953686714,2.8785982132,100,False
+"Roof bolters, mining",47-5043,-18.9,78540,High school diploma or equivalent,None,2025,0.125156447291,0.250312894583,100,False
+"Forestry and conservation science teachers, postsecondary",25-1043,2.8,101420,Doctoral or professional degree,None,2025,80.7259063721,84.4805984497,100,False
+"Patternmakers, metal and plastic",51-4062,-22.8,58000,High school diploma or equivalent,None,2025,44.1802253723,38.7984962463,100,False
+Farm labor contractors,13-1074,7.4,58460,No formal educational credential,Less than 5 years,2025,22.903629303,26.5331668854,100,False
+Agricultural engineers,17-2021,6.9,98590,Bachelor's degree,None,2025,81.2265319824,77.4718399048,100,True
+Geographers,19-3092,-2.1,102040,Bachelor's degree,None,2025,97.6220245361,98.2478103638,100,False
+"Model makers, wood",51-7031,-3.3,56550,High school diploma or equivalent,None,2025,37.5469322205,34.7934913635,100,False
+"Rail transportation workers, all other",53-4099,4.4,56360,High school diploma or equivalent,None,2025,,,100,False
+Prosthodontists,29-1024,5.8,311180,Doctoral or professional degree,None,2025,44.0550689697,45.6821022034,0,False
+Pediatric surgeons,29-1243,2,559030,Doctoral or professional degree,None,2025,37.7972450256,39.2991256714,0,False
+Timing device assemblers and adjusters,51-2061,-6.1,62620,High school diploma or equivalent,None,2025,49.8122634888,44.4305381775,0,False
